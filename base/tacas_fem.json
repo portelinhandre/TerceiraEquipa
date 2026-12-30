@@ -31,9 +31,7 @@
  },
  "portugal": {
   "nome": "Taça de Portugal feminina",
-  "fora": {
-   "PVA": ["Ponte de Vagos", "Ponte de Vagos"]
-  },
+  "fora": {},
   "rondas": [
    {
     "nome": "16 avos de final",
@@ -47,7 +45,7 @@
      ["2026-11-15", "GIL", "BRA", [0, 1]],
      ["2026-11-15", "LXS", "VSC", [0, 5]],
      ["2026-11-15", "OUR", "ADF", [5, 0]],
-     ["2026-11-15", "PVA", "SCP", [0, 3]],
+     ["2026-11-15", "JUV", "SCP", [0, 3]],
      ["2026-11-14", "ALB", "RIO", [2, 1]],
      ["2026-11-14", "FUT", "ADE", [8, 0]],
      ["2026-11-14", "DAV", "RAC", [0, 8]],

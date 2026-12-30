@@ -445,3 +445,4 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - Todas as segundas: preencher os resultados novos e rever dias e horas. Na Taça de Portugal, juntar a ronda seguinte quando for conhecida. Um empate decidido nos penáltis dá erro de propósito: é preciso indicar quem passou e adaptar o `tacasfem.py`.
 - As taças não entram nos números do campeonato. Ficam em Provas, Feminino, Taças, e na página de cada equipa, em Taças.
 - Por confirmar, à espera do regulamento de 2026/27: desempates, prolongamento, tempo de jogo e substituições, e as datas das meias-finais e da final da Taça da Liga. O Benfica–FC Porto aparece a 9/1 em duas fontes e a 10/1 noutra.
+- O betexplorer chama "Ponte de Vagos" ao JuveForce (JuveForce – ADC Ponte de Vagos, II Divisão).
