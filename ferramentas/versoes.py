@@ -5,7 +5,7 @@ import hashlib,re,sys
 from pathlib import Path
 R=Path(__file__).resolve().parent.parent;mal=0
 GERAL=('tema.js','visual.css','visual.js','exportar.js','plano.js','nomeacoes.js');OBS=('tema.js','observador.css','observador-regras.js','observador-textos.js','observador-relatorio.js','nomeacoes.js','observador-importar.js','observador.js')
-for alvo,L in (('index.html',GERAL),('observador.html',OBS),('sw.js',GERAL+OBS)):
+for alvo,L in (('index.html',GERAL),('observador.html',OBS),('sw.js',GERAL+OBS+('mudar.js',)),('mudar.html',('tema.js','observador.css','mudar.js'))):
     a=(R/alvo).read_text();b=a
     for f in L:
         v=hashlib.sha1((R/f).read_bytes()).hexdigest()[:8]

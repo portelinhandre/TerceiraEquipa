@@ -145,3 +145,5 @@
 @media(min-width:761px){.bal .tx{container-type:inline-size}.bal.cap h1{font-size:min(clamp(38px,5vw,70px),calc(100cqi/(var(--n)*.52)))}}
 .pj1 .ac .bt:only-child{grid-column:1/-1}
 @media(max-width:640px){.lu2{display:none}}
+/* Aviso do endereço antigo. */
+.mud{display:block;padding:13px max(5vw,16px);background:var(--sol);color:#13201f;text-align:center;text-decoration:none}.mud span{text-decoration:underline;text-underline-offset:4px;white-space:nowrap}@media print{.mud{display:none}}

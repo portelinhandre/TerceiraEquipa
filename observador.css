@@ -69,3 +69,7 @@ pre{font:15px/1.55 "Public Sans",sans-serif;white-space:pre-wrap;overflow-wrap:a
 /* Botão do fundo claro ou escuro: a lua leva ao escuro, o sol ao claro. No papel é sempre claro. */
 .tem{flex:none;align-self:center;width:44px;height:44px;display:grid;place-items:center;padding:0;border:1px solid #5f8c93;border-radius:6px;background:#0a323a;color:#fff;cursor:pointer}.tem:hover{background:#082a31}.tem svg{width:22px;height:22px}.tem .sol,.tem.e .lua{display:none}.tem.e .sol{display:inline}@media print{:root:root{color-scheme:light!important}}
 .top a{white-space:nowrap}@media(max-width:400px){.top .in{gap:8px}}
+/* Aviso do endereço antigo. */
+.mud{display:block;padding:13px max(5vw,16px);background:var(--sol);color:#13201f;text-align:center;text-decoration:none}.mud span{text-decoration:underline;text-underline-offset:4px;white-space:nowrap}@media print{.mud{display:none}}
+.bt.p{background:var(--sol);border-color:var(--sol);color:#13201f}.pg ol{padding-left:22px;line-height:1.7}
+.pg>h1{margin-bottom:10px}.pg .ac+.mut,.pg #st+.mut{margin-top:18px}
