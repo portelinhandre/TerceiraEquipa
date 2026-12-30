@@ -1,0 +1,40 @@
+{
+"nota": "ag = golos que foram autogolos do adversário; jogos = [adversário, data, minuto]; mais = golos com autor que a lista do Flashscore não traz. Ver ferramentas/autogolos.py.",
+"atualizado": "2026-12-30",
+"nacional": {
+ "PAC": {"ag": 1, "jogos": [["Trofense", "2026-11-08", "65"]]},
+ "SJV": {"ag": 1, "jogos": [["Varzim", "2026-10-11", "82"]], "mais": [["Deivid Kauan", 1]]},
+ "ATL": {"ag": 1, "jogos": [["Oliveirense", "2026-12-20", "34"]]},
+ "MAF": {"ag": 1, "jogos": [["Lusitano Évora", "2026-12-11", "45+2"]]},
+ "OVA": {"ag": 2, "jogos": [["Alpendorada", "2026-11-01", "23"], ["Camacha", "2026-12-06", "25"]]},
+ "SAJ": {"ag": 1, "jogos": [["Sousense", "2026-12-20", "49"]]},
+ "SAL": {"ag": 1, "jogos": [["Alpendorada", "2026-12-13", "90+4"]]},
+ "SOU": {"ag": 1, "jogos": [["Salgueiros", "2026-11-01", "18"]]},
+ "MOR": {"ag": 1, "jogos": [["Sertanense", "2026-08-23", "82"]]},
+ "USE": {"ag": 1, "jogos": [["O Elvas", "2026-10-11", "86"]]},
+ "MAL": {"ag": 1, "jogos": [["União da Serra", "2026-10-25", "12"]]},
+ "MLV": {"ag": 0, "jogos": [], "mais": [["João Coelho", 1]]},
+ "STN": {"ag": 0, "jogos": [], "mais": [["João Coelho", -1]]},
+ "ELV": {"ag": 0, "jogos": [], "mais": [["Lucão", 1]]},
+ "BCB": {"ag": 0, "jogos": [], "mais": [["Rodrigo Dias", 1]]},
+ "IMO": {"ag": 2, "jogos": [["1.º Dezembro", "2026-08-16", "81"], ["Portel", "2026-10-11", "87"]], "mais": [["Rafael Baião", 1]]},
+ "SCB": {"ag": 0, "jogos": [], "mais": [["Rúben Pestana", 1], ["Yan Feres", 1]]},
+ "VFC": {"ag": 1, "jogos": [["Amora", "2026-08-23", "32"]]},
+ "DEZ": {"ag": 0, "jogos": [], "mais": [["David Vilela Fernandes", 1]]},
+ "AMO": {"ag": 1, "jogos": [["Aljustrelense", "2026-11-28", "53"]]},
+ "POR": {"ag": 0, "jogos": [], "mais": [["Gonçalo Pereira", 1]]},
+ "SRP": {"ag": 0, "jogos": [], "mais": [["Gonçalo Pereira", -1]]},
+ "LAJ": {"ag": 1, "jogos": [["Juv. Évora", "2026-10-04", "3"]]}
+},
+"feminino": {
+ "SCP": {"ag": 1, "jogos": [["Marítimo", "2026-09-18", "90+3"]]},
+ "VAL": {"ag": 1, "jogos": [["Marítimo", "2026-10-25", "45"]]}
+},
+"sub23": {
+ "SCP": {"ag": 1, "jogos": [["Torreense", "2026-12-05", "19"]]},
+ "RIO": {"ag": 1, "jogos": [["SC Braga", "2026-09-19", "73"]]},
+ "TOR": {"ag": 1, "jogos": [["Estrela da Amadora", "2026-10-27", "7"]]},
+ "VIZ": {"ag": 1, "jogos": [["Gil Vicente", "2026-10-13", "53"]]},
+ "MAR": {"ag": 1, "jogos": [["Benfica", "2026-09-25", "45+1"]]}
+}
+}

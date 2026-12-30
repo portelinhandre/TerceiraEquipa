@@ -1,5 +1,6 @@
 # Constrói feminino.json (futebol feminino sénior) a partir de base/feminino.json. Mesma lógica de nacional.py.
 import json,os,sys
+from autogolos import junta
 from desempate import ordenar
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/feminino.json'),encoding='utf-8'))
 JG=json.load(open(os.path.join(R,'base/jogadores_fem.json'),encoding='utf-8'))   # plantéis e marcadores: ver INSTRUCOES.md
@@ -103,7 +104,7 @@ for S in B['series']:
         if U['pts']<=4 and s<4: W.append(f"Momento: {pl(U['pts'],'ponto','pontos')} nos últimos cinco jogos.")
         if um>=4 and um>=x['v']*.6: W.append(f"Margens curtas: {um} das {x['v']} vitórias foram por um golo.")
         if x['e']>=x['j']*.45: W.append(f"Muitos empates: {x['e']} em {x['j']} jogos.")
-        mk=JG['marcadores'].get(t,[]);go=JG['plantel'].get(t,{}).get('golos_omitidos',0);sg=sum(m[1] for m in mk)+go
+        go=JG['plantel'].get(t,{}).get('golos_omitidos',0);mk,ag,sa=junta('feminino',t,JG['marcadores'].get(t,[]),x['gm'],go);sg=sum(m[1] for m in mk)+go
         if sg>x['gm']: avisos.append(f"{t}: a lista de marcadores soma {sg} golos, a tabela {x['gm']}")
         if mk and (len(mk)<2 or mk[0][1]>mk[1][1]) and x['gm']>=9 and mk[0][1]>=x['gm']*.4: W.insert(0,f"Depende de {mk[0][0]}: {mk[0][1]} dos {x['gm']} golos.")
         elif x['gm']>=15 and len(mk)>=9: P.append(f"Golos repartidos por {len(mk)} jogadoras.")
@@ -124,7 +125,7 @@ for S in B['series']:
         em=os.path.exists(os.path.join(R,'emblemas',K(t)+'.png'))
         if not em: avisos.append(f'{t}: sem emblema, a página mostra a sigla')
         EQ[K(t)]=dict(sig=t,emblema=em,**{k:info[t][k] for k in('nome','curto','cor','cor2')},pos=i,reg=x,agora=None,casa=C,fora=O,zeros=z,branco=br,ratq=AT[t],rdef=DF[t],top4=top,u5=U,distancia=' '.join(d),forma=[q['r'] for q in u],fortes=P[:6],vigiar=W[:6],nota=' '.join(nota),
-          res=[lim(q) for q in f],conhecidos=len(f),plantel=[dict(zip(CA,z)) for z in sorted(pq.get('j',[]),key=lambda z:-(z[4] or 0))],plantel_fonte=pq.get('fonte',''),parcial=bool(pq.get('parcial')),marcadores=mk,golos_omitidos=go,omitidos=JG['plantel'].get(t,{}).get('omitidos',0),sem_autor=x['gm']-sg,proximos=[dict(lim(q),hora=q['hora']) for q in px],tecnica=[dict(nome=a,funcao=b) for a,b in B['tecnica'].get(t,[])],**(QP.get(t) or dict(equipamentos=[],marca='',equip_nota='')),**f3de(t,S))
+          res=[lim(q) for q in f],conhecidos=len(f),plantel=[dict(zip(CA,z)) for z in sorted(pq.get('j',[]),key=lambda z:-(z[4] or 0))],plantel_fonte=pq.get('fonte',''),parcial=bool(pq.get('parcial')),marcadores=mk,golos_omitidos=go,omitidos=JG['plantel'].get(t,{}).get('omitidos',0),sem_autor=sa,autogolos=ag,proximos=[dict(lim(q),hora=q['hora']) for q in px],tecnica=[dict(nome=a,funcao=b) for a,b in B['tecnica'].get(t,[])],**(QP.get(t) or dict(equipamentos=[],marca='',equip_nota='')),**f3de(t,S))
     jog=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos'],hora=q['hora'],**({'prog':1} if q.get('prog') else {})) for (a,b),q in J.items()]
     rec=sorted((q for q in jog if q['j']==N and q['golos']),key=lambda q:q['data']);nx=[q for q in jog if q['j']==N+1];px=sorted((q for q in nx if not q['golos'] and q['data']),key=lambda q:(q['data'],q['hora'] or ''))
     C_=lambda k:EQ[k]['curto'];av=[S['aviso']] if S.get('aviso') else []

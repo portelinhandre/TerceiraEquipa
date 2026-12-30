@@ -1,12 +1,14 @@
 # Constrói sub23.json (Liga Next Gen, a antiga Liga Revelação, sub-23) a partir de base/sub23.json: primeira fase (tabela única, 160 jogos) e 2.ª fase. Jogadores: só maiores de 18 anos, de base/jogadores_s23.json.
 import json,os,sys
 from recinto import extra
+from autogolos import junta
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub23.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S23-'+t;JS=json.load(open(os.path.join(R,'base/jogadores_s23.json'),encoding='utf-8'))
 def jog(t,gm):
     m=JS['marcadores'][t];g=dict((JS['adultos'][i][0],q) for i,q in m['j']);p=JS['plantel'][t];sg=sum(g.values())+m['omitidos']
     if sg>gm: erros.append(f'{t}: os marcadores somam {sg} golos, a tabela {gm}')
-    return dict(plantel=[dict(nome=n,num=u,setor=s,g=g.get(n,0)) for n,u,s in p['j']],plantel_fonte=p['fonte'],parcial=p['parcial'],omitidos=p['omitidos'],marcadores=sorted(([n,q] for n,q in g.items()),key=lambda x:-x[1]),golos_omitidos=m['omitidos'],sem_autor=gm-sg)
+    mk,ag,sa=junta('sub23',t,list(g.items()),gm,m['omitidos']);g=dict(mk)
+    return dict(plantel=[dict(nome=n,num=u,setor=s,g=g.get(n,0)) for n,u,s in p['j']],plantel_fonte=p['fonte'],parcial=p['parcial'],omitidos=p['omitidos'],marcadores=mk,golos_omitidos=m['omitidos'],sem_autor=sa,autogolos=ag)
 
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
 # equipamentos do mesmo clube, já na plataforma (a página copia-os da equipa sénior)
