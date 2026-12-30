@@ -1,8 +1,9 @@
 """Taça da Liga e Taça de Portugal femininas. Lê base/tacas_fem.json e devolve as duas fases para feminino.json; junta o percurso a cada equipa.
-Quem chama é o feminino.py. O regulamento de 2026/27 não é conhecido: desempates, prolongamento e tempo de jogo ficam por confirmar."""
+Quem chama é o feminino.py. Regras: regulamentos da FPF de 2026/27, enviados pelo utilizador (index.html: TJ, regras, esquema; plano.js: REG)."""
 import json
 from pathlib import Path
 from tacaafs import conta,dc,dl
+from desempate import ordenar
 R=Path(__file__).resolve().parent.parent;K=lambda t:'FEM-'+t
 def tacas(out,hoje):
     B=json.load(open(R/'base/tacas_fem.json'));E={k:(e,p) for p in out for k,e in p['equipas'].items()};erros=[]
@@ -20,10 +21,10 @@ def tacas(out,hoje):
     for g,T in G['grupos'].items():
         J=[dict(j=x[1],data=x[2],casa=K(x[3]),fora=K(x[4]),golos=x[5],**({'hora':x[6]} if len(x)>6 else {})) for x in G['jogos'] if x[0]==g];U=[K(t) for t in T]
         if len(J)!=10 or {frozenset((x['casa'],x['fora'])) for x in J}!={frozenset((a,b)) for a in U for b in U if a!=b}: erros.append(f'Taça da Liga, Grupo {g}: calendário incompleto')
-        tb=conta(U,J)
+        tb=ordenar({r['t']:r for r in conta(U,J)},[(x['casa'],x['fora'],x['golos']) for x in J])   # confronto direto primeiro (artigo 14.º)
         for i,r in enumerate(tb,1):
             q[r['t']]=eq(r['t'],f"{i}.º no Grupo {g}")
-        S.append(dict(nome='Grupo '+g,texto='Cinco equipas, a uma volta; em cada jornada folga uma. Passam às meias-finais as duas primeiras. Os dias e as horas são provisórios. As datas das meias-finais e da final, os desempates e as regras do jogo estão por confirmar.',tabela=tb,jogos=J))
+        S.append(dict(nome='Grupo '+g,texto='Cinco equipas, a uma volta; em cada jornada folga uma. Passam às meias-finais as duas primeiras. Os dias e as horas são provisórios. As datas das meias-finais e da final estão por confirmar.',tabela=tb,jogos=J))
     for s in S:
         for i,r in enumerate(s['tabela'],1): percurso('taca-liga-fem',f"Taça da Liga: {i}.º no {s['nome']}, com {r['pts']} {'ponto' if r['pts']==1 else 'pontos'} em {r['j']} {'jogo' if r['j']==1 else 'jogos'}",r['t'],s['jogos'],'Acabou a fase de grupos.')
     base=dict(de='fbpi',fem=True,nivel='Taças',escalao='Seniores femininos')
@@ -48,5 +49,5 @@ def tacas(out,hoje):
     for t in T-set(FO):
         u=[x for x in J if x['golos'] and t in(x['casa'],x['fora'])][0];percurso('taca-portugal-fem','Taça de Portugal',t,J,f"Saiu nos {u['r']}.")
     F.append(dict(id='taca-portugal-fem',**base,nome='Taça de Portugal',curto='Taça de Portugal',titulo='Taça de Portugal feminina',lead='',texto='',eq=qe,
-        series=[dict(nome='Eliminatórias',elim=1,texto='Os quartos de final são num só jogo e as meias-finais a duas mãos. As horas estão por confirmar.',empate='Os quartos de final são num só jogo, as meias-finais a duas mãos e a final a 6 de junho. O que acontece em caso de empate está por confirmar no regulamento desta época.',tabela=[],jogos=J,caminho=CA)]))
+        series=[dict(nome='Eliminatórias',elim=1,texto='Os quartos de final são num só jogo e as meias-finais a duas mãos. As horas estão por confirmar.',empate='Num só jogo, se houver empate, há prolongamento de 30 minutos e depois penáltis. Nas meias-finais somam-se os golos dos dois jogos; se houver empate, o prolongamento e os penáltis são no segundo.',tabela=[],jogos=J,caminho=CA)]))
     return F,erros
