@@ -1,0 +1,1059 @@
+{
+ "AFO": {
+  "nome": "Estrela FC Afonsoeirense",
+  "curto": "Afonsoeirense",
+  "cor": "#125c3a",
+  "cor2": "#f5c800",
+  "campo": "Campo Municipal, Afonsoeiro",
+  "treinador": "Evaldo",
+  "tecnica": [
+   {
+    "nome": "Filipe Peralta",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "José Lobo",
+    "funcao": "Fisioterapeuta"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "Gonçalo Domingos"
+   ],
+   "DEF": [
+    "Patrick Freitas",
+    "Miguel Borlido",
+    "Waldine Dombela",
+    "Edionilton Furtado",
+    "André Gimo"
+   ],
+   "MED": [
+    "Enzo Mangione",
+    "Tiago Palheira",
+    "Braima Fati",
+    "André Santos",
+    "Júlio Silva",
+    "Tomás Bray",
+    "Emanuel Antome"
+   ],
+   "AVA": [
+    "João Rodrigues",
+    "Tristan Skerrett",
+    "Adrian Lungu",
+    "Afonso Amaral",
+    "Yaquib Malah",
+    "Nehemiah Skerrett",
+    "Miguel Guimarães",
+    "Hugo Ferreira",
+    "Jerson Direito",
+    "Alejo Ahnalli"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola amarela com mangas verdes, calção verde, meias brancas",
+    "camisola": {
+     "base": "#f6cf1c",
+     "manga": "#12783f",
+     "gola": "#12783f",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#12783f",
+    "meias": "#ffffff"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Preto com mangas amarelas, calção e meias pretos",
+    "camisola": {
+     "base": "#161616",
+     "manga": "#d9d21a",
+     "gola": "#4aa3d8",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": "#161616"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Camisola azul-turquesa, calção e meias pretos",
+    "camisola": {
+     "base": "#2f8fae",
+     "manga": "#2f8fae",
+     "gola": "#2f8fae",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": "#161616"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Camisola azul, calção e meias azul-marinho",
+    "camisola": {
+     "base": "#1b46b8",
+     "manga": "#1b46b8",
+     "gola": "#1b2a55",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1b2a55",
+    "meias": "#1b2a55"
+   }
+  ],
+  "marca": "Aronick",
+  "equip_nota": "Principal e guarda-redes: fotografias na ficha da FPF de 13/12/2026; o principal foi confirmado como o desta época. Alternativo: fotografia do Jornal de Desporto de 25 de outubro de 2026. Calção e meias do guarda-redes 2: loja oficial da Desportiva, kit de 2026.",
+  "pos_fonte": "zerozero"
+ },
+ "ALC": {
+  "nome": "GD Alcochetense",
+  "curto": "Alcochetense",
+  "cor": "#17633b",
+  "cor2": "#ffffff",
+  "campo": "Campo Francisco Catalão, Alcochete",
+  "treinador": "Cláudio Pires",
+  "tecnica": [
+   {
+    "nome": "José Tavares",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "João Ferreira",
+    "funcao": "Fisioterapeuta"
+   }
+  ],
+  "setores": {
+   "GR": [],
+   "DEF": [
+    "Duarte Henriques",
+    "Rafael Rua",
+    "Gustavo Sequeira",
+    "Tomás Fradinho",
+    "Rúben Fernandes",
+    "João Santos"
+   ],
+   "MED": [
+    "Bernardo Baeta",
+    "Tiago Santos",
+    "Daniel Racsan",
+    "Adelin Racsan",
+    "Pedro Madruga"
+   ],
+   "AVA": [
+    "Gerson Santos",
+    "Tomás Fernandes",
+    "Dennis Lizardo",
+    "Tomás Freitas",
+    "Osvaldo Lucas"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Faixas horizontais verdes e brancas, calção preto, meias verdes e brancas",
+    "camisola": {
+     "base": "#1f9d63",
+     "manga": "#1f9d63",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null,
+     "aneis": "#ffffff"
+    },
+    "calcao": "#161616",
+    "meias": "#1f9d63"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com gola e pormenores verdes",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#1f9d63",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Camisola azul; calção e meias por confirmar",
+    "camisola": {
+     "base": "#2f86dc",
+     "manga": "#2f86dc",
+     "gola": "#2f86dc",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "adidas",
+  "equip_nota": "Principal confirmado em 2026/27 por fotografia do Jornal de Desporto de 19 de setembro de 2026. Alternativo: loja da Desportiva, 2025/26, por confirmar. Guarda-redes: fotografias na ficha da FPF de 13/12/2026.",
+  "pos_fonte": "Jornal de Desporto"
+ },
+ "ALS": {
+  "nome": "AC Alcacerense",
+  "curto": "Alcacerense",
+  "cor": "#1b4a7d",
+  "cor2": "#e0b52a",
+  "campo": "Estádio Municipal, Alcácer do Sal",
+  "treinador": "José Rodrigues",
+  "tecnica": [
+   {
+    "nome": "Francisco Fortunato",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Diogo Santos",
+    "funcao": "Treinador estagiário"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "José Morna",
+    "Duarte Afonso",
+    "Vitalie Slacfenco"
+   ],
+   "DEF": [
+    "Daniel Severino",
+    "Filipe Jacinto",
+    "João Lázaro",
+    "Eric Sanches",
+    "Francisco Madeira",
+    "Jorge Mendes",
+    "Bernardo Lopes",
+    "João Elias",
+    "Iuri Costa"
+   ],
+   "MED": [
+    "Martim Ângelo",
+    "Bernardo Fernandes",
+    "João Santos",
+    "Hugo Oliveira",
+    "Nuno Rocha"
+   ],
+   "AVA": [
+    "Tomás Baião",
+    "Afonso Fernandes",
+    "Bruno Miranda",
+    "Tomás Palmela",
+    "Salvador Bento",
+    "Francisco Lince",
+    "Xavier Grilo",
+    "Miguel Gomes",
+    "Caue Vanderley"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola metade amarela e metade verde; calção e meias por confirmar",
+    "camisola": {
+     "base": "#f2d21b",
+     "manga": "#f2d21b",
+     "gola": "#1e9a4a",
+     "riscas": null,
+     "ombro": null,
+     "metade": "#1e9a4a"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola branca com faixa verde e amarela ao centro, calção e meias brancos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#17a04c",
+     "riscas": null,
+     "ombro": null,
+     "centro": [
+      "#17a04c",
+      "#f4d316",
+      "#17a04c"
+     ]
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Camisola cinzenta e preta, às manchas; calção e meias por confirmar",
+    "camisola": {
+     "base": "#6b6b6b",
+     "manga": "#6b6b6b",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Play",
+  "equip_nota": "Principal, guarda-redes e marca: fotografias na ficha da FPF de 13/12/2026; o principal foi confirmado como o desta época. Alternativo: fotografia do Jornal de Desporto de 3 de outubro de 2026.",
+  "nota": "José Rodrigues aparece nas fichas desde a 7.ª jornada, no lugar de José Pereira. A troca não foi noticiada.",
+  "pos_fonte": "zerozero"
+ },
+ "ALV": {
+  "nome": "FC Alvaladense",
+  "curto": "Alvaladense",
+  "cor": "#a01b17",
+  "cor2": "#f4d42a",
+  "campo": "Campo Municipal, Alvalade do Sado",
+  "treinador": "Flávio Pereira",
+  "tecnica": [
+   {
+    "nome": "André Aurélio",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Rafael Sampaio",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Rúben Pereira",
+    "funcao": "Treinador de guarda-redes"
+   },
+   {
+    "nome": "Fábio Moreno",
+    "funcao": "Diretor técnico"
+   },
+   {
+    "nome": "Nuno Sobral",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Pedro Mestre",
+    "funcao": "Fisioterapeuta"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "Nelson Barão",
+    "Martim Sérgio"
+   ],
+   "DEF": [
+    "Eduardo Santos",
+    "Rui Carvalho",
+    "Luís Carvalhinho",
+    "Vasco Rosa",
+    "Guilherme Guerreiro",
+    "Diogo Pais"
+   ],
+   "MED": [
+    "Daniel Gonçalves",
+    "Rodrigo Mendes",
+    "Rafael Sobral",
+    "José Assunção",
+    "Pedro Matias",
+    "João Barradinhas",
+    "André Nunes",
+    "Vítor Raposo"
+   ],
+   "AVA": [
+    "Afonso Branco",
+    "André Mendes",
+    "Rui Hilário"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola às riscas verticais vermelhas e brancas, com mangas vermelhas; calção e meias por confirmar",
+    "camisola": {
+     "base": "#d3202a",
+     "manga": "#d3202a",
+     "gola": "#d3202a",
+     "riscas": "#ffffff",
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Play",
+  "equip_nota": "Principal: fotografias na ficha da FPF de 13/12/2026, com o emblema do clube. Faltam o alternativo, o de guarda-redes e a marca."
+ },
+ "CAR": {
+  "nome": "Juventude Desportiva do Carvalhal",
+  "curto": "Carvalhal",
+  "cor": "#1a5796",
+  "cor2": "#ffffff",
+  "campo": "Parque Desportivo, Carvalhal",
+  "treinador": "Rúben Nunes",
+  "tecnica": [
+   {
+    "nome": "Diogo Sobral",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Miguel Matias",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "Ângelo Marcelino",
+    "funcao": "Delegado"
+   }
+  ],
+  "setores": {
+   "GR": [],
+   "DEF": [
+    "Cláudio Tsambo",
+    "Simão Picanço",
+    "Dario Caixas",
+    "Alexander",
+    "Rafael Ganhão",
+    "Bernardo Duarte",
+    "Miguel Baracinha"
+   ],
+   "MED": [
+    "Kaua Dutra",
+    "Diogo Rosa",
+    "Gabriel Vidal",
+    "Rodrigo Gomes",
+    "Tiago Pereira",
+    "Tomás Rocha",
+    "Hugo Xavier",
+    "Alexandre Guerreiro",
+    "Fábio Garrido"
+   ],
+   "AVA": [
+    "Ivan Moncovio",
+    "Francisco Morais",
+    "Diogo Marques",
+    "Igor Simões",
+    "Leandro Pereira",
+    "Diogo António",
+    "Martim Silva"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola azul com faixa diagonal branca e gola branca, calção azul",
+    "camisola": {
+     "base": "#1f4fc4",
+     "manga": "#1f4fc4",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null,
+     "faixa": "#ffffff"
+    },
+    "calcao": "#1f4fc4",
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola branca com linhas e gola azuis, calção branco",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#1f4fc4",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#ffffff",
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Camisola magenta com gola branca, calção amarelo",
+    "camisola": {
+     "base": "#a81f7a",
+     "manga": "#a81f7a",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#f2cf1d",
+    "meias": null
+   }
+  ],
+  "marca": "Play",
+  "equip_nota": "Camisolas do principal e do guarda-redes: ficha da FPF de 13/12/2026. Alternativo: fotografia de jogo. Calções: recolha para a plataforma, dezembro de 2026.",
+  "pos_fonte": "Jornal de Desporto"
+ },
+ "MEL": {
+  "nome": "Juventude Desportiva Melidense",
+  "curto": "Melidense",
+  "cor": "#1a1a1a",
+  "cor2": "#f3ef1a",
+  "campo": "Campo do Castelo, Melides",
+  "treinador": "José Guerreiro",
+  "tecnica": [
+   {
+    "nome": "António Jorge Pinto",
+    "funcao": "Treinador-adjunto"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "André Marques",
+    "Romeu Parreira",
+    "Pedro Jorge"
+   ],
+   "DEF": [
+    "Marco Soares",
+    "Ricardo Costa",
+    "Rodrigo Candeias",
+    "Simão Silva",
+    "Eduardo Morais",
+    "Marcelo Campião",
+    "Pedro Francisco",
+    "Tomás Gomes",
+    "André Fiuza",
+    "José Batista"
+   ],
+   "MED": [
+    "Tomás Costa",
+    "Pedro Machado",
+    "Gonçalo Valente",
+    "Miguel Jorge",
+    "Rodrigo Pereira",
+    "Bernardo Matos",
+    "André Salvado"
+   ],
+   "AVA": [
+    "Diogo António",
+    "Francisco Matos",
+    "Miguel Ângelo",
+    "João Batista",
+    "Alexandre Godinho"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola amarela com faixa diagonal preta e branca, calção e meias amarelos",
+    "camisola": {
+     "base": "#f4d316",
+     "manga": "#f4d316",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null,
+     "faixa": "#161616"
+    },
+    "calcao": "#f4d316",
+    "meias": "#f4d316"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola branca com pormenores pretos, calção branco com lateral preta, meias pretas",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#ffffff",
+    "meias": "#161616"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo azul",
+    "camisola": {
+     "base": "#1f4fc4",
+     "manga": "#1f4fc4",
+     "gola": "#1f4fc4",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1f4fc4",
+    "meias": "#1f4fc4"
+   }
+  ],
+  "marca": "Lacatoni (2025/26)",
+  "equip_nota": "Principal: fotografias do Jornal de Desporto de março e abril de 2026 e da ficha da FPF de 13/12/2026. Alternativo: fotografia de jogo. Guarda-redes: recolha para a plataforma, dezembro de 2026."
+ },
+ "OLI": {
+  "nome": "Bairro do Olival",
+  "curto": "Bairro do Olival",
+  "cor": "#2b5f2f",
+  "cor2": "#ffffff",
+  "campo": "Campo dos Bairros do Olival e S. João, Alcácer do Sal",
+  "treinador": "Duarte Tavares",
+  "tecnica": [
+   {
+    "nome": "Rui Guerreiro",
+    "funcao": "Delegado"
+   }
+  ],
+  "setores": {
+   "GR": [],
+   "DEF": [
+    "Nelson Nunes",
+    "Miguel Carreira",
+    "Elton Silva",
+    "Eric Garcia",
+    "Rafael Cruz",
+    "João Romano"
+   ],
+   "MED": [
+    "João Vital",
+    "Alexandre Garcia",
+    "Filipe Pinto",
+    "Daniel Nepomuceno",
+    "Afonso Bregieiro",
+    "Martim Ermidas",
+    "Rúben Firmino"
+   ],
+   "AVA": []
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola de riscas verticais verdes e brancas; calção e meias por confirmar",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#12603f",
+     "riscas": "#12603f",
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Camisola branca e cor-de-rosa, com mangas cor-de-rosa; calção e meias por confirmar",
+    "camisola": {
+     "base": "#f2eef2",
+     "manga": "#e8328c",
+     "gola": "#e8328c",
+     "riscas": null,
+     "ombro": null,
+     "degrade": "#e8328c"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "equip_nota": "Principal e guarda-redes: fotografias dos jogadores na ficha da FPF de 13/12/2026, confirmadas como desta época. Faltam os calções, as meias, o alternativo e a marca.",
+  "nota": "Duarte Tavares é o treinador desde outubro. O nome completo do clube está por confirmar.",
+  "pos_fonte": "Jornal de Desporto"
+ },
+ "PIN": {
+  "nome": "CD Pinhalnovense",
+  "curto": "Pinhalnovense",
+  "cor": "#1b2299",
+  "cor2": "#e08f1f",
+  "campo": "Campo Santos Jorge, Pinhal Novo",
+  "treinador": "Carlos Neves",
+  "tecnica": [
+   {
+    "nome": "Marco Dias",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Vasco Lucas",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Hugo Alves",
+    "funcao": "Treinador de guarda-redes"
+   },
+   {
+    "nome": "Francisco Coelho",
+    "funcao": "Preparador físico"
+   },
+   {
+    "nome": "Manuel Vinagre",
+    "funcao": "Audiovisuais"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "Rafael Mendão",
+    "Simão Almeida",
+    "Marco Mosca"
+   ],
+   "DEF": [
+    "Gerson Ferreira",
+    "Tomás Crujo",
+    "André Canilhas",
+    "André Pardal",
+    "Ricardo Reis",
+    "Dimuca Quingumba",
+    "João Martinho"
+   ],
+   "MED": [
+    "Brás Tchuda",
+    "Tomás Barreira",
+    "Bruno Grou",
+    "João Carmo",
+    "Duarte Santos",
+    "José Marinheiro",
+    "Derasse Mendes",
+    "Aldair Paulo"
+   ],
+   "AVA": [
+    "Diogo Tomé",
+    "Jorge Iguarán",
+    "Diogo Firmino",
+    "Diogo Dias"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Riscas verticais azuis e brancas, calção e meias azuis",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#1f4fc0",
+     "riscas": "#1f4fc0",
+     "ombro": null
+    },
+    "calcao": "#1f4fc0",
+    "meias": "#1f4fc0"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo azul-marinho, com números dourados",
+    "camisola": {
+     "base": "#17213f",
+     "manga": "#17213f",
+     "gola": "#17213f",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#17213f",
+    "meias": "#17213f"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Camisola e calção pretos, meias verdes",
+    "camisola": {
+     "base": "#161616",
+     "manga": "#161616",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": "#1d9a4c"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Todo verde",
+    "camisola": {
+     "base": "#3fae5a",
+     "manga": "#3fae5a",
+     "gola": "#3fae5a",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#3fae5a",
+    "meias": "#3fae5a"
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Principal e guarda-redes: fotografias do Jornal de Desporto de dezembro de 2026. Alternativo: fotografia de jogo. Guarda-redes 2: fotografias na ficha da FPF de 13/12/2026. Calção do guarda-redes de verde: recolha para a plataforma, dezembro de 2026.",
+  "nota": "O jogo com o Alcacerense terminou 7–1 na ficha. A tabela do Jornal de Desporto conta menos três golos."
+ },
+ "QUI": {
+  "nome": "Quintajense FC",
+  "curto": "Quintajense",
+  "cor": "#1d4a86",
+  "cor2": "#eaa42a",
+  "campo": "Campo Leonel Martins, Quinta do Anjo",
+  "treinador": "Duarte Moreira",
+  "tecnica": [
+   {
+    "nome": "João Nunes",
+    "funcao": "Treinador-adjunto (na pré-época)"
+   },
+   {
+    "nome": "Gil Costa",
+    "funcao": "Massagista"
+   },
+   {
+    "nome": "José Guerreiro",
+    "funcao": "Diretor desportivo"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "Daniel Soares",
+    "Caio Melgaço"
+   ],
+   "DEF": [
+    "Francisco Gonçalves",
+    "Francisco Sousa",
+    "Renato Ferreira",
+    "Mayron Souza",
+    "Gonçalo Fernandes",
+    "Énio Silva",
+    "Carlos Souza",
+    "Bernardo Maurício"
+   ],
+   "MED": [
+    "Diogo António",
+    "Rafael Grenho",
+    "Martim Rodrigues",
+    "Afonso Caramelo",
+    "José Arana",
+    "Miguel Barreiros"
+   ],
+   "AVA": [
+    "Filipe Rocha",
+    "Afonso Luzia",
+    "Victor Souza",
+    "Daniel Cherepynchuk",
+    "Pedro Lopes",
+    "André Leite"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Riscas verticais azuis e amarelas, gola branca, calção e meias azul-royal",
+    "camisola": {
+     "base": "#f4d316",
+     "manga": "#f4d316",
+     "gola": "#ffffff",
+     "riscas": "#1f4fc0",
+     "ombro": null
+    },
+    "calcao": "#1f4fc0",
+    "meias": "#1f4fc0"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola branca, calção azul-royal, meias amarelas",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1f4fc0",
+    "meias": "#f4d316"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo bordô",
+    "camisola": {
+     "base": "#7c1530",
+     "manga": "#7c1530",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#7c1530",
+    "meias": "#5c1428"
+   }
+  ],
+  "marca": "Tepa",
+  "equip_nota": "Principal e guarda-redes: fotografia da equipa. Alternativo: página da equipa de veteranos do clube em veteranos.pt, sem indicação de época. Calção do guarda-redes: recolha para a plataforma, dezembro de 2026.",
+  "nota": "Duarte Moreira está no banco desde a 3.ª jornada. O plantel foi muito renovado no verão: ficaram seis jogadores."
+ },
+ "SAM": {
+  "nome": "AD Samouquense",
+  "curto": "Samouquense",
+  "cor": "#242424",
+  "cor2": "#ffffff",
+  "campo": "Campo Municipal, Samouco",
+  "treinador": "Tiago Fernandes",
+  "tecnica": [
+   {
+    "nome": "Estevão Labreca",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Filipe Almeida",
+    "funcao": "Treinador-adjunto"
+   }
+  ],
+  "setores": {
+   "GR": [],
+   "DEF": [
+    "Rui Santos",
+    "Rodrigo Silva"
+   ],
+   "MED": [
+    "João Mendonça"
+   ],
+   "AVA": [
+    "André Almeida",
+    "João Fina",
+    "Rodrigo André",
+    "Gonçalo Rocha"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Todo preto",
+    "camisola": {
+     "base": "#1b1b1d",
+     "manga": "#1b1b1d",
+     "gola": "#1b1b1d",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1b1b1d",
+    "meias": "#1b1b1d"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola branca com faixa preta ao centro, calção e meias pretos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null,
+     "centro": [
+      "#161616",
+      "#161616"
+     ]
+    },
+    "calcao": "#161616",
+    "meias": "#161616"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo azul",
+    "camisola": {
+     "base": "#27509c",
+     "manga": "#27509c",
+     "gola": "#27509c",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#27509c",
+    "meias": "#27509c"
+   }
+  ],
+  "marca": "Play",
+  "equip_nota": "Camisolas do principal e do guarda-redes: ficha da FPF de 13/12/2026. Alternativo: fotografia da equipa. Calção, meias e marca: recolha para a plataforma, dezembro de 2026.",
+  "pos_fonte": "Jornal de Desporto"
+ },
+ "AGM": {
+  "nome": "CDR Águas de Moura",
+  "curto": "Águas de Moura",
+  "cor": "#a8171c",
+  "cor2": "#ffffff",
+  "campo": "Campo do Olival, Águas de Moura",
+  "treinador": "Shawn Omrani",
+  "tecnica": [
+   {
+    "nome": "Filipe Batista",
+    "funcao": "Treinador-adjunto"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "Francisco Tchimbavo",
+    "Martinho Loureiro"
+   ],
+   "DEF": [
+    "Lourenço Caixeirinho",
+    "Rúben Maia",
+    "Tiago Silva",
+    "Diogo Assunção",
+    "Bernardo Carapinha",
+    "Rodrigo Lima",
+    "João Dju",
+    "Miguel Silva",
+    "Tomás Azevedo",
+    "Rodrigo Vilela"
+   ],
+   "MED": [
+    "Pedro Mendonça",
+    "Gonçalo Moreira",
+    "Tiago Nascimento",
+    "Diogo Travassos",
+    "Martim Gonçalves"
+   ],
+   "AVA": [
+    "Mykola Bicher",
+    "Gonçalo Ramos",
+    "António Marques",
+    "Elton Oliveira",
+    "Daniel Oliveira",
+    "Pedro Fonseca"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola às riscas verticais vermelhas e pretas, calção vermelho e preto, meias pretas",
+    "camisola": {
+     "base": "#d3202a",
+     "manga": "#d3202a",
+     "gola": "#161616",
+     "riscas": "#161616",
+     "ombro": null
+    },
+    "calcao": "#b81f2c",
+    "meias": "#161616"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Camisola azul-clara",
+    "camisola": {
+     "base": "#58b4d6",
+     "manga": "#58b4d6",
+     "gola": "#58b4d6",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Umbro",
+  "equip_nota": "Camisolas e marca: fotografias na ficha da FPF de 13/12/2026. Calção e meias: fotografia do Jornal de Desporto de 20 de agosto de 2026, no jogo com o Pinhalnovense.",
+  "pos_fonte": "zerozero"
+ }
+}

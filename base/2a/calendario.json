@@ -1,0 +1,442 @@
+[
+{
+"j": 12,
+"data": "2027-01-10",
+"casa": "AFO",
+"fora": "AGM",
+"campo": "Campo Municipal, Afonsoeiro",
+"hora": "15h00"
+},
+{
+"j": 12,
+"data": "2027-01-10",
+"casa": "ALC",
+"fora": "ALS",
+"campo": "Campo Francisco Catalão, Alcochete",
+"hora": "15h00"
+},
+{
+"j": 12,
+"data": "2027-01-10",
+"casa": "ALV",
+"fora": "OLI",
+"campo": "Campo Municipal, Alvalade do Sado",
+"hora": "15h00"
+},
+{
+"j": 12,
+"data": "2027-01-10",
+"casa": "CAR",
+"fora": "QUI",
+"campo": "Parque Desportivo, Carvalhal",
+"hora": "15h00"
+},
+{
+"j": 12,
+"data": "2027-01-10",
+"casa": "MEL",
+"fora": "SAM",
+"campo": "Campo do Castelo, Melides",
+"hora": "15h00"
+},
+{
+"j": 13,
+"data": "2027-01-17",
+"casa": "AGM",
+"fora": "MEL",
+"campo": "Campo do Olival, Águas de Moura",
+"hora": "15h30"
+},
+{
+"j": 13,
+"data": "2027-01-17",
+"casa": "ALS",
+"fora": "ALV",
+"campo": "Estádio Municipal, Alcácer do Sal",
+"hora": "15h30"
+},
+{
+"j": 13,
+"data": "2027-01-17",
+"casa": "OLI",
+"fora": "AFO",
+"campo": "Campo dos Bairros do Olival e S. João, Alcácer do Sal",
+"hora": "15h30"
+},
+{
+"j": 13,
+"data": "2027-01-17",
+"casa": "QUI",
+"fora": "ALC",
+"campo": "Campo Leonel Martins, Quinta do Anjo",
+"hora": "15h30"
+},
+{
+"j": 13,
+"data": "2027-01-17",
+"casa": "SAM",
+"fora": "PIN",
+"campo": "Campo Municipal, Samouco",
+"hora": "15h30"
+},
+{
+"j": 14,
+"data": "2027-01-24",
+"casa": "ALC",
+"fora": "CAR",
+"campo": "Campo Francisco Catalão, Alcochete",
+"hora": "15h30"
+},
+{
+"j": 14,
+"data": "2027-01-24",
+"casa": "ALS",
+"fora": "AFO",
+"campo": "Estádio Municipal, Alcácer do Sal",
+"hora": "15h30"
+},
+{
+"j": 14,
+"data": "2027-01-24",
+"casa": "ALV",
+"fora": "QUI",
+"campo": "Campo Municipal, Alvalade do Sado",
+"hora": "15h30"
+},
+{
+"j": 14,
+"data": "2027-01-24",
+"casa": "MEL",
+"fora": "OLI",
+"campo": "Campo do Castelo, Melides",
+"hora": "15h30"
+},
+{
+"j": 14,
+"data": "2027-01-24",
+"casa": "PIN",
+"fora": "AGM",
+"campo": "Campo Santos Jorge, Pinhal Novo",
+"hora": "15h30"
+},
+{
+"j": 15,
+"data": "2027-02-07",
+"casa": "AGM",
+"fora": "SAM",
+"campo": "Campo do Olival, Águas de Moura",
+"hora": "15h30"
+},
+{
+"j": 15,
+"data": "2027-02-07",
+"casa": "CAR",
+"fora": "ALV",
+"campo": "Parque Desportivo, Carvalhal",
+"hora": "15h30"
+},
+{
+"j": 15,
+"data": "2027-02-07",
+"casa": "MEL",
+"fora": "ALS",
+"campo": "Campo do Castelo, Melides",
+"hora": "15h30"
+},
+{
+"j": 15,
+"data": "2027-02-07",
+"casa": "OLI",
+"fora": "PIN",
+"campo": "Campo dos Bairros do Olival e S. João, Alcácer do Sal",
+"hora": "15h30"
+},
+{
+"j": 15,
+"data": "2027-02-07",
+"casa": "QUI",
+"fora": "AFO",
+"campo": "Campo Leonel Martins, Quinta do Anjo",
+"hora": "15h30"
+},
+{
+"j": 16,
+"data": "2027-02-14",
+"casa": "AFO",
+"fora": "CAR",
+"campo": "Campo Municipal, Afonsoeiro",
+"hora": "15h30"
+},
+{
+"j": 16,
+"data": "2027-02-14",
+"casa": "ALS",
+"fora": "PIN",
+"campo": "Estádio Municipal, Alcácer do Sal",
+"hora": "15h30"
+},
+{
+"j": 16,
+"data": "2027-02-14",
+"casa": "ALV",
+"fora": "ALC",
+"campo": "Campo Municipal, Alvalade do Sado",
+"hora": "15h30"
+},
+{
+"j": 16,
+"data": "2027-02-14",
+"casa": "MEL",
+"fora": "QUI",
+"campo": "Campo do Castelo, Melides",
+"hora": "15h30"
+},
+{
+"j": 16,
+"data": "2027-02-14",
+"casa": "SAM",
+"fora": "OLI",
+"campo": "Campo Municipal, Samouco",
+"hora": "15h30"
+},
+{
+"j": 17,
+"data": "2027-02-28",
+"casa": "ALC",
+"fora": "AFO",
+"campo": "Campo Francisco Catalão, Alcochete",
+"hora": "15h30"
+},
+{
+"j": 17,
+"data": "2027-02-28",
+"casa": "CAR",
+"fora": "MEL",
+"campo": "Parque Desportivo, Carvalhal",
+"hora": "15h30"
+},
+{
+"j": 17,
+"data": "2027-02-28",
+"casa": "OLI",
+"fora": "AGM",
+"campo": "Campo dos Bairros do Olival e S. João, Alcácer do Sal",
+"hora": "15h30"
+},
+{
+"j": 17,
+"data": "2027-02-28",
+"casa": "QUI",
+"fora": "PIN",
+"campo": "Campo Leonel Martins, Quinta do Anjo",
+"hora": "15h30"
+},
+{
+"j": 17,
+"data": "2027-02-28",
+"casa": "SAM",
+"fora": "ALS",
+"campo": "Campo Municipal, Samouco",
+"hora": "15h30"
+},
+{
+"j": 18,
+"data": "2027-03-07",
+"casa": "AFO",
+"fora": "ALV",
+"campo": "Campo Municipal, Afonsoeiro",
+"hora": "15h30"
+},
+{
+"j": 18,
+"data": "2027-03-07",
+"casa": "ALS",
+"fora": "AGM",
+"campo": "Estádio Municipal, Alcácer do Sal",
+"hora": "15h30"
+},
+{
+"j": 18,
+"data": "2027-03-07",
+"casa": "MEL",
+"fora": "ALC",
+"campo": "Campo do Castelo, Melides",
+"hora": "15h30"
+},
+{
+"j": 18,
+"data": "2027-03-07",
+"casa": "PIN",
+"fora": "CAR",
+"campo": "Campo Santos Jorge, Pinhal Novo",
+"hora": "15h30"
+},
+{
+"j": 18,
+"data": "2027-03-07",
+"casa": "SAM",
+"fora": "QUI",
+"campo": "Campo Municipal, Samouco",
+"hora": "15h30"
+},
+{
+"j": 19,
+"data": "2027-03-14",
+"casa": "ALC",
+"fora": "PIN",
+"campo": "Campo Francisco Catalão, Alcochete",
+"hora": "15h30"
+},
+{
+"j": 19,
+"data": "2027-03-14",
+"casa": "ALS",
+"fora": "OLI",
+"campo": "Estádio Municipal, Alcácer do Sal",
+"hora": "15h30"
+},
+{
+"j": 19,
+"data": "2027-03-14",
+"casa": "ALV",
+"fora": "MEL",
+"campo": "Campo Municipal, Alvalade do Sado",
+"hora": "15h30"
+},
+{
+"j": 19,
+"data": "2027-03-14",
+"casa": "CAR",
+"fora": "SAM",
+"campo": "Parque Desportivo, Carvalhal",
+"hora": "15h30"
+},
+{
+"j": 19,
+"data": "2027-03-14",
+"casa": "QUI",
+"fora": "AGM",
+"campo": "Campo Leonel Martins, Quinta do Anjo",
+"hora": "15h30"
+},
+{
+"j": 20,
+"data": "2027-03-21",
+"casa": "AGM",
+"fora": "CAR",
+"campo": "Campo do Olival, Águas de Moura",
+"hora": "15h30"
+},
+{
+"j": 20,
+"data": "2027-03-21",
+"casa": "ALC",
+"fora": "SAM",
+"campo": "Campo Francisco Catalão, Alcochete",
+"hora": "15h30"
+},
+{
+"j": 20,
+"data": "2027-03-21",
+"casa": "MEL",
+"fora": "AFO",
+"campo": "Campo do Castelo, Melides",
+"hora": "15h30"
+},
+{
+"j": 20,
+"data": "2027-03-21",
+"casa": "OLI",
+"fora": "QUI",
+"campo": "Campo dos Bairros do Olival e S. João, Alcácer do Sal",
+"hora": "15h30"
+},
+{
+"j": 20,
+"data": "2027-03-21",
+"casa": "PIN",
+"fora": "ALV",
+"campo": "Campo Santos Jorge, Pinhal Novo",
+"hora": "15h30"
+},
+{
+"j": 21,
+"data": "2027-04-04",
+"casa": "AFO",
+"fora": "PIN",
+"campo": "Campo Municipal, Afonsoeiro",
+"hora": "16h00"
+},
+{
+"j": 21,
+"data": "2027-04-04",
+"casa": "ALC",
+"fora": "AGM",
+"campo": "Campo Francisco Catalão, Alcochete",
+"hora": "16h00"
+},
+{
+"j": 21,
+"data": "2027-04-04",
+"casa": "ALV",
+"fora": "SAM",
+"campo": "Campo Municipal, Alvalade do Sado",
+"hora": "16h00"
+},
+{
+"j": 21,
+"data": "2027-04-04",
+"casa": "CAR",
+"fora": "OLI",
+"campo": "Parque Desportivo, Carvalhal",
+"hora": "16h00"
+},
+{
+"j": 21,
+"data": "2027-04-04",
+"casa": "QUI",
+"fora": "ALS",
+"campo": "Campo Leonel Martins, Quinta do Anjo",
+"hora": "16h00"
+},
+{
+"j": 22,
+"data": "2027-04-11",
+"casa": "AGM",
+"fora": "ALV",
+"campo": "Campo do Olival, Águas de Moura",
+"hora": "16h00"
+},
+{
+"j": 22,
+"data": "2027-04-11",
+"casa": "ALS",
+"fora": "CAR",
+"campo": "Estádio Municipal, Alcácer do Sal",
+"hora": "16h00"
+},
+{
+"j": 22,
+"data": "2027-04-11",
+"casa": "OLI",
+"fora": "ALC",
+"campo": "Campo dos Bairros do Olival e S. João, Alcácer do Sal",
+"hora": "16h00"
+},
+{
+"j": 22,
+"data": "2027-04-11",
+"casa": "PIN",
+"fora": "MEL",
+"campo": "Campo Santos Jorge, Pinhal Novo",
+"hora": "16h00"
+},
+{
+"j": 22,
+"data": "2027-04-11",
+"casa": "SAM",
+"fora": "AFO",
+"campo": "Campo Municipal, Samouco",
+"hora": "16h00"
+}
+]

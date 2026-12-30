@@ -1,0 +1,1826 @@
+[
+ {
+  "clube": "Fátima",
+  "siglas": [
+   "NAC-FAT"
+  ],
+  "muda": {
+   "Grená com branco, calção grená": "Principal"
+  },
+  "novos": [],
+  "marca": "Lacatoni",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Maia Lidador",
+  "siglas": [
+   "NAC-MAI"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Principal",
+    "desc": "Listas azuis e vermelhas",
+    "camisola": {
+     "base": "#1f4fb0",
+     "manga": "#1f4fb0",
+     "gola": "#1f4fb0",
+     "riscas": "#c8202f"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Macron",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Maria da Fonte",
+  "siglas": [
+   "NAC-MFO"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Principal",
+    "desc": "Branco com uma risca, com preto e dourado",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Arsmara",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Nazarenos",
+  "siglas": [
+   "NAC-NAZ"
+  ],
+  "muda": {
+   "Metade preta e metade branca, mangas trocadas, calção e meias pretos": "Principal"
+  },
+  "novos": [],
+  "marca": "Belma",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "União de Lamas",
+  "siglas": [
+   "NAC-LAM"
+  ],
+  "muda": {
+   "Listas vermelhas e pretas, calção e meias pretos": "Principal"
+  },
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Azul-claro com branco",
+    "camisola": {
+     "base": "#8cc8ec",
+     "manga": "#8cc8ec",
+     "gola": "#8cc8ec"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Tecnic",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Racing Power",
+  "siglas": [
+   "F19-RAC",
+   "FEM-RAC",
+   "FEM-RPB"
+  ],
+  "muda": {
+   "Laranja, calção preto": "Principal"
+  },
+  "novos": [],
+  "marca": "Claw",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "SC Celoricense",
+  "siglas": [
+   "S2-CEL"
+  ],
+  "muda": {
+   "Listas horizontais verdes e brancas, calção preto ou branco": "Principal"
+  },
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com preto",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Juvan",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Caldas",
+  "siglas": [
+   "NAC-CAL",
+   "S2-CAL",
+   "S27-CAL",
+   "S29-CAL"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com padrão discreto",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Amarelo com preto e branco",
+    "camisola": {
+     "base": "#f5d21b",
+     "manga": "#f5d21b",
+     "gola": "#f5d21b"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Camacha",
+  "siglas": [
+   "NAC-CAM"
+  ],
+  "muda": {
+   "Listas vermelhas e brancas com outras cores, calção branco e meias vermelhas": "Usado em jogo"
+  },
+  "novos": [
+   {
+    "tipo": "Principal",
+    "desc": "Branco com faixa azul na diagonal",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff",
+     "faixa": "#1f4fb0"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Amarelo com laranja e preto, usado na Taça",
+    "camisola": {
+     "base": "#f5d21b",
+     "manga": "#f5d21b",
+     "gola": "#f5d21b"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "CDT",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Cinfães",
+  "siglas": [
+   "NAC-CIN"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Belma",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Imortal",
+  "siglas": [
+   "NAC-IMO"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "G Sport",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; fotografias de jogo em amorafcsad.pt, 2026/27",
+  "pecas": {
+   "Vermelho com faixas finas brancas, calção branco, meias da cor do calção": {
+    "desc": "Vermelho com faixas finas brancas, calção branco, meias vermelhas",
+    "calcao": "#ffffff",
+    "meias": "#c8202f"
+   },
+   "Vermelho com faixas finas brancas, calção branco": {
+    "desc": "Vermelho com faixas finas brancas, calção branco, meias vermelhas",
+    "calcao": "#ffffff",
+    "meias": "#c8202f"
+   }
+  }
+ },
+ {
+  "clube": "Oliv. Hospital",
+  "siglas": [
+   "NAC-OHO"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Madtiger",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Juv. Évora",
+  "siglas": [
+   "NAC-JUV",
+   "S2-JUV",
+   "S27-JUV",
+   "S29-JUV"
+  ],
+  "muda": {
+   "Listas azuis e brancas, gola branca": "Principal"
+  },
+  "novos": [],
+  "marca": "Select",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Montalegre",
+  "siglas": [
+   "NAC-MON"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com laranja",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Louletano",
+  "siglas": [
+   "NAC-LOU",
+   "S27-LDC",
+   "S29-LDC"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Preto com vermelho",
+    "camisola": {
+     "base": "#17181a",
+     "manga": "#17181a",
+     "gola": "#17181a"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Tirsense",
+  "siglas": [
+   "NAC-TIR",
+   "FEM-TIR"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com gola polo azul-marinho",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#1b2a4a"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Sanjoanense",
+  "siglas": [
+   "NAC-SAJ",
+   "S2-SAJ",
+   "F29-SAJ",
+   "S27-SAJ",
+   "S29-SAN"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com dourado e preto",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Kelme",
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Paredes",
+  "siglas": [
+   "NAC-PAR"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com azul",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Terceiro",
+    "desc": "Azul-marinho com riscas finas brancas",
+    "camisola": {
+     "base": "#1b2a4a",
+     "manga": "#1b2a4a",
+     "gola": "#1b2a4a"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Santa Clara",
+  "siglas": [
+   "NAC-SCB",
+   "FEM-STC",
+   "S19-STC",
+   "S23-STC"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Terceiro",
+    "desc": "Azul com branco",
+    "camisola": {
+     "base": "#1f4fb0",
+     "manga": "#1f4fb0",
+     "gola": "#1f4fb0"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; alternativo pela legenda do clube no Instagram; fotografias de jogo em amorafcsad.pt e estrelamadora.pt, 2026/27",
+  "pecas": {
+   "Vermelho": {
+    "desc": "Vermelho, calção branco, meias vermelhas",
+    "calcao": "#ffffff",
+    "meias": "#c8202f"
+   }
+  }
+ },
+ {
+  "clube": "Tondela",
+  "siglas": [
+   "F29-TON",
+   "S15-TON",
+   "S27-TON",
+   "S29-TON"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Preto com amarelo e verde",
+    "camisola": {
+     "base": "#17181a",
+     "manga": "#17181a",
+     "gola": "#17181a"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Terceiro",
+    "desc": "Branco com riscas finas pretas",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; fotografias de jogo em cdnacional.pt, 2026/27",
+  "pecas": {
+   "Riscas verdes e amarelas, mangas amarelas": {
+    "desc": "Riscas verdes e amarelas, mangas amarelas, calção e meias amarelos",
+    "calcao": "#f3cf1f",
+    "meias": "#f3cf1f"
+   }
+  }
+ },
+ {
+  "clube": "Nacional",
+  "siglas": [
+   "S17-CNA",
+   "S29-NAC"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Dourado com riscas finas brancas",
+    "camisola": {
+     "base": "#c9a24a",
+     "manga": "#c9a24a",
+     "gola": "#c9a24a"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Terceiro",
+    "desc": "Roxo com rosa e vermelho",
+    "camisola": {
+     "base": "#5b2a86",
+     "manga": "#5b2a86",
+     "gola": "#5b2a86"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo roxo",
+    "camisola": {
+     "base": "#6b35a8",
+     "manga": "#6b35a8",
+     "gola": "#6b35a8"
+    },
+    "calcao": "#6b35a8",
+    "meias": "#6b35a8"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Todo amarelo",
+    "camisola": {
+     "base": "#f3c51f",
+     "manga": "#f3c51f",
+     "gola": "#f3c51f"
+    },
+    "calcao": "#f3c51f",
+    "meias": "#f3c51f"
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; fotografias de jogo em cdnacional.pt, 2026/27",
+  "pecas": {}
+ },
+ {
+  "clube": "Chaves",
+  "siglas": [
+   "NAC-CHB",
+   "S2-CHA",
+   "S29-CHA"
+  ],
+  "muda": {
+   "Rosa": "Terceiro",
+   "Cor-de-rosa": "Terceiro"
+  },
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Castanho com branco e preto",
+    "camisola": {
+     "base": "#6b4a34",
+     "manga": "#6b4a34",
+     "gola": "#6b4a34"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; apresentação oficial dos equipamentos em gdchaves.pt, 2026/27",
+  "pecas": {
+   "Azul-marinho com faixa vermelha ao centro, gola branca": {
+    "desc": "Azul-marinho com risca grená ao centro, gola branca, calção azul-marinho",
+    "calcao": "#16264d",
+    "meias": null
+   },
+   "Azul-marinho com risca grená ao centro, gola branca": {
+    "desc": "Azul-marinho com risca grená ao centro, gola branca, calção azul-marinho",
+    "calcao": "#16264d",
+    "meias": null
+   },
+   "Cor-de-rosa": {
+    "desc": "Cor-de-rosa, calção rosa-forte",
+    "calcao": "#ec2f8c",
+    "meias": null
+   },
+   "Castanho com branco e preto": {
+    "desc": "Cinzento muito escuro com padrão discreto e pormenores coloridos, calção igual",
+    "calcao": "#2c2b2e",
+    "meias": null,
+    "camisola": {
+     "base": "#2c2b2e",
+     "manga": "#2c2b2e",
+     "gola": "#2c2b2e"
+    }
+   }
+  }
+ },
+ {
+  "clube": "Leixões",
+  "siglas": [
+   "S2-LEI",
+   "F29-LXS",
+   "FEM-LXS",
+   "S17-LEI",
+   "S23-LEI",
+   "S29-LEI"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Terceiro",
+    "desc": "Branco com vermelho",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; fotografias de jogo em fcvizela.pt e cdnacional.pt, 2026/27",
+  "pecas": {
+   "Riscas vermelhas e brancas, mangas brancas": {
+    "desc": "Riscas vermelhas e brancas, mangas brancas, calção e meias brancos",
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   }
+  }
+ },
+ {
+  "clube": "Torreense",
+  "siglas": [
+   "S2-TOR",
+   "F17-TOR",
+   "F19-TOR",
+   "FEM-TOR",
+   "S17-TOR",
+   "S19-TOR",
+   "S23-TOR"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Terceiro",
+    "desc": "Azul-claro com bordô e branco",
+    "camisola": {
+     "base": "#8cc8ec",
+     "manga": "#8cc8ec",
+     "gola": "#8cc8ec"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Verde com branco",
+    "camisola": {
+     "base": "#1c9a50",
+     "manga": "#1c9a50",
+     "gola": "#1c9a50"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Alverca",
+  "siglas": [
+   "NAC-ALB",
+   "F29-ALV",
+   "FEM-ALV",
+   "S15-ALV",
+   "S17-ALV",
+   "S19-ALV"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Amarelo com preto e laranja",
+    "camisola": {
+     "base": "#f5d21b",
+     "manga": "#f5d21b",
+     "gola": "#f5d21b"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Arouca",
+  "siglas": [
+   "FEM-ARO"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Cinzento aos quadrados, com preto",
+    "camisola": {
+     "base": "#9a9da1",
+     "manga": "#9a9da1",
+     "gola": "#9a9da1"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; fotografias de jogo em estrelamadora.pt e gilvicentefc.pt, 2026/27",
+  "pecas": {
+   "Amarelo, com gola polo e punhos azul-escuros": {
+    "desc": "Amarelo, com gola polo e punhos azul-escuros, calção azul, meias amarelas",
+    "calcao": "#1f55b0",
+    "meias": "#f3d42a"
+   },
+   "Preto com vivos claros": {
+    "desc": "Preto com vivos claros, calção e meias pretos",
+    "calcao": "#17181a",
+    "meias": "#17181a"
+   }
+  }
+ },
+ {
+  "clube": "Casa Pia",
+  "siglas": [
+   "S2-CPI",
+   "F29-CPI",
+   "FEM-CPI",
+   "S17-CPI",
+   "S19-CPI"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Azul com azul-claro e branco",
+    "camisola": {
+     "base": "#1f4fb0",
+     "manga": "#1f4fb0",
+     "gola": "#1f4fb0"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "Gil Vicente",
+  "siglas": [
+   "F29-GIL",
+   "FEM-GIL",
+   "S15-GIL",
+   "S19-GIL",
+   "S23-GIL",
+   "S27-GIL"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Amarelo com dourado e preto",
+    "camisola": {
+     "base": "#f5d21b",
+     "manga": "#f5d21b",
+     "gola": "#f5d21b"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; loja oficial do clube e fotografias de jogo em gilvicentefc.pt, 2026/27",
+  "pecas": {
+   "Azul com gola branca e punhos brancos e vermelhos": {
+    "desc": "Azul com gola branca e punhos brancos e vermelhos, calção e meias azuis",
+    "calcao": "#2455c4",
+    "meias": "#2455c4"
+   },
+   "Branco-creme com riscas finas, gola polo e punhos vermelhos": {
+    "desc": "Branco-creme com riscas finas, gola polo e punhos vermelhos, calção branco-creme, meias iguais com topo vermelho",
+    "calcao": "#e6dfd0",
+    "meias": "#e6dfd0"
+   },
+   "Preto com gola e detalhes rosa": {
+    "desc": "Preto com gola e detalhes rosa, calção preto, meias pretas com topo rosa",
+    "calcao": "#17181a",
+    "meias": "#17181a"
+   }
+  }
+ },
+ {
+  "clube": "Marítimo",
+  "siglas": [
+   "S2-CSM",
+   "F19-MAR",
+   "FEM-MAR",
+   "S23-MAR",
+   "S27-MAR"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Verde com branco",
+    "camisola": {
+     "base": "#1c9a50",
+     "manga": "#1c9a50",
+     "gola": "#1c9a50"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; fotografias de jogo em moreirensefc.pt, 2026/27",
+  "pecas": {
+   "Riscas vermelhas e verdes, gola branca": {
+    "desc": "Riscas vermelhas e verdes, gola branca, calção branco, meias vermelhas",
+    "calcao": "#ffffff",
+    "meias": "#c8202f"
+   }
+  }
+ },
+ {
+  "clube": "Moreirense",
+  "siglas": [
+   "S2-MOR",
+   "FEM-MOR",
+   "S19-MOR",
+   "S23-MOR",
+   "S27-MOR",
+   "S29-MOR"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Vermelho com preto e branco",
+    "camisola": {
+     "base": "#c8202f",
+     "manga": "#c8202f",
+     "gola": "#c8202f"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Rosa com preto",
+    "camisola": {
+     "base": "#ec6ba5",
+     "manga": "#ec6ba5",
+     "gola": "#ec6ba5"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Vermelho com padrão preto, calção preto, meias vermelhas, na formação",
+    "camisola": {
+     "base": "#c8202f",
+     "manga": "#c8202f",
+     "gola": "#17181a"
+    },
+    "calcao": "#17181a",
+    "meias": "#c8202f"
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; fotografias de jogo em moreirensefc.pt, 2026/27",
+  "pecas": {
+   "Amarelo com xadrez discreto": {
+    "desc": "Amarelo com xadrez discreto, calção verde, meias amarelas",
+    "calcao": "#0f6b3a",
+    "meias": "#f3cf1f"
+   }
+  }
+ },
+ {
+  "clube": "Penafiel",
+  "siglas": [
+   "FEM-PEN",
+   "S23-PEN",
+   "S27-PEN"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Verde com branco",
+    "camisola": {
+     "base": "#1c9a50",
+     "manga": "#1c9a50",
+     "gola": "#1c9a50"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; fotografias de jogo em fcfamalicao.pt e fcvizela.pt, 2026/27",
+  "pecas": {
+   "Vermelho com gola polo preta": {
+    "desc": "Vermelho com gola polo preta, calção preto, meias vermelhas",
+    "calcao": "#17181a",
+    "meias": "#c8202f"
+   }
+  }
+ },
+ {
+  "clube": "SC Braga",
+  "siglas": [
+   "NAC-BRB",
+   "S2-BRB",
+   "F17-BRA",
+   "F19-BRA",
+   "FEM-BRA",
+   "S15-BRA",
+   "S17-BRA",
+   "S19-BRA",
+   "S23-BRA",
+   "S27-BRB",
+   "F29-BRAB",
+   "FEM-BRAB"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Verde",
+    "camisola": {
+     "base": "#1c9a50",
+     "manga": "#1c9a50",
+     "gola": "#1c9a50"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Preto com branco e cinzento",
+    "camisola": {
+     "base": "#17181a",
+     "manga": "#17181a",
+     "gola": "#17181a"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes 3",
+    "desc": "Amarelo com laranja e preto",
+    "camisola": {
+     "base": "#f5d21b",
+     "manga": "#f5d21b",
+     "gola": "#f5d21b"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "SL Benfica",
+  "siglas": [
+   "S2-SLB",
+   "F17-SLB",
+   "F19-SLB",
+   "FEM-SLB",
+   "S15-SLB",
+   "S17-SLB",
+   "S19-SLB",
+   "S23-SLB",
+   "S27-SLB",
+   "FEM-SLBB"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Azul-claro com azul-marinho e amarelo",
+    "camisola": {
+     "base": "#8cc8ec",
+     "manga": "#8cc8ec",
+     "gola": "#8cc8ec"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Amarelo com preto e branco",
+    "camisola": {
+     "base": "#f5d21b",
+     "manga": "#f5d21b",
+     "gola": "#f5d21b"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "FC Porto",
+  "siglas": [
+   "S2-POB",
+   "F17-FCP",
+   "F19-FCP",
+   "FEM-FCP",
+   "S15-FCP",
+   "S17-FCP",
+   "S19-FCP",
+   "S27-POB",
+   "FEM-FCPB"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Laranja com azul-claro e azul-marinho",
+    "camisola": {
+     "base": "#f57a1f",
+     "manga": "#f57a1f",
+     "gola": "#f57a1f"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; fotografias de jogo em gilvicentefc.pt, 2026/27",
+  "pecas": {
+   "Rubi escuro com gola polo e detalhes creme": {
+    "desc": "Rubi escuro com gola polo e detalhes creme, calção e meias iguais",
+    "calcao": "#4a1a2e",
+    "meias": "#4a1a2e"
+   }
+  }
+ },
+ {
+  "clube": "Vizela",
+  "siglas": [
+   "S2-VIZ",
+   "S19-VIZ",
+   "S23-VIZ",
+   "S27-VIZ"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Laranja com dourado",
+    "camisola": {
+     "base": "#f57a1f",
+     "manga": "#f57a1f",
+     "gola": "#f57a1f"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Bordô",
+    "camisola": {
+     "base": "#7c1b34",
+     "manga": "#7c1b34",
+     "gola": "#7c1b34"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026; fotografias de jogo em fcvizela.pt, 2026/27",
+  "pecas": {
+   "Azul-claro com riscas finas brancas, gola polo branca": {
+    "desc": "Azul-claro com riscas finas brancas, gola polo branca, calção branco, meias azul-claras; também com calção azul-marinho",
+    "calcao": "#ffffff",
+    "meias": "#6cc0ea"
+   },
+   "Preto com gola e punhos azul-claros": {
+    "desc": "Preto com gola e punhos azul-claros, calção e meias pretos",
+    "calcao": "#17181a",
+    "meias": "#17181a"
+   },
+   "Branco com gola e punhos azul-marinho": {
+    "desc": "Todo branco, com gola e punhos azul-marinho",
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   "Laranja com dourado": {
+    "desc": "Laranja com dourado, calção e meias laranja",
+    "calcao": "#f2662a",
+    "meias": "#f2662a"
+   }
+  }
+ },
+ {
+  "clube": "UD Leiria",
+  "siglas": [
+   "S2-UDL",
+   "FEM-LEI",
+   "S19-LEI",
+   "S23-ULE",
+   "S27-UDL"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Azul-claro, usado na Taça",
+    "camisola": {
+     "base": "#8cc8ec",
+     "manga": "#8cc8ec",
+     "gola": "#8cc8ec"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Football Kit Archive, por pesquisa em dezembro de 2026"
+ },
+ {
+  "clube": "AD Esposende",
+  "siglas": [
+   "FEM-ESP"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho e branco",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "fonte": "Legenda do clube no Instagram, 2026/27; só diz as cores, não o desenho"
+ },
+ {
+  "clube": "Oeiras",
+  "siglas": [
+   "S27-OEI"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Riscas vermelhas e brancas": {
+    "desc": "Riscas vermelhas e brancas, calção e meias brancos",
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   "Preto com listas brancas nas mangas": {
+    "desc": "Preto com listas brancas nas mangas, calção e meias pretos",
+    "calcao": "#26262a",
+    "meias": "#26262a"
+   },
+   "Amarelo": {
+    "desc": "Todo amarelo",
+    "calcao": "#f5ec3a",
+    "meias": "#f5ec3a"
+   },
+   "Azul": {
+    "desc": "Todo azul",
+    "calcao": "#1a4fd0",
+    "meias": "#1a4fd0"
+   }
+  },
+  "marca": null,
+  "fonte": "kits completos da loja oficial do clube na Desportiva, vistos em dezembro de 2026"
+ },
+ {
+  "clube": "D. João I",
+  "siglas": [
+   "S2-DJO"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Azul com listas brancas nas mangas": {
+    "desc": "Azul com listas brancas nas mangas, calção e meias azuis",
+    "calcao": "#1a5fd0",
+    "meias": "#1a5fd0"
+   },
+   "Branco com listas azuis nas mangas": {
+    "desc": "Branco com listas azuis nas mangas, calção e meias brancos",
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   "Amarelo com listas pretas nas mangas": {
+    "desc": "Amarelo com listas pretas nas mangas, calção e meias amarelos",
+    "calcao": "#f3cf12",
+    "meias": "#f3cf12"
+   }
+  },
+  "marca": null,
+  "fonte": "kits completos da loja oficial do clube na Desportiva, vistos em dezembro de 2026"
+ },
+ {
+  "clube": "Colégio Atlântico",
+  "siglas": [
+   "S2-CAA"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Vermelho com listas brancas nas mangas": {
+    "desc": "Vermelho com listas brancas nas mangas, calção e meias vermelhos",
+    "calcao": "#d0142c",
+    "meias": "#d0142c"
+   }
+  },
+  "marca": null,
+  "fonte": "kits completos da loja oficial do clube na Desportiva, vistos em dezembro de 2026"
+ },
+ {
+  "clube": "Real SC",
+  "siglas": [
+   "NAC-REA"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Riscas azuis com amarelo, calção e meias amarelos, na formação",
+    "camisola": {
+     "base": "#4aa3d8",
+     "manga": "#4aa3d8",
+     "gola": "#f3cf1f",
+     "riscas": "#f3cf1f"
+    },
+    "calcao": "#f3cf1f",
+    "meias": "#f3cf1f"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Todo laranja, na formação",
+    "camisola": {
+     "base": "#ee6a24",
+     "manga": "#ee6a24",
+     "gola": "#ee6a24"
+    },
+    "calcao": "#ee6a24",
+    "meias": "#ee6a24"
+   }
+  ],
+  "pecas": {
+   "Preto; há outro vermelho": {
+    "desc": "Todo preto; há outro todo vermelho",
+    "calcao": "#17181a",
+    "meias": "#17181a"
+   }
+  },
+  "marca": null,
+  "fonte": "kits completos da loja oficial do clube na Desportiva, vistos em dezembro de 2026; fotografias de jogo em realsportclube.com, 2026/27"
+ },
+ {
+  "clube": "Famalicão",
+  "siglas": [
+   "FEM-FAM",
+   "S15-FAM",
+   "S17-FAM",
+   "S19-FAM",
+   "S23-FAM",
+   "S27-FAM"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo dourado com gola e punhos escuros, na formação e Sub-23",
+    "camisola": {
+     "base": "#c9a452",
+     "manga": "#c9a452",
+     "gola": "#2b2b2b"
+    },
+    "calcao": "#c9a452",
+    "meias": "#c9a452"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Preto com padrão dourado e gola dourada, calção preto",
+    "camisola": {
+     "base": "#17181a",
+     "manga": "#17181a",
+     "gola": "#c9a452"
+    },
+    "calcao": "#17181a",
+    "meias": "#17181a"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Amarelo com gola e punhos azul-escuros, calção amarelo",
+    "camisola": {
+     "base": "#f3d42a",
+     "manga": "#f3d42a",
+     "gola": "#16264d"
+    },
+    "calcao": "#f3d42a",
+    "meias": "#f3d42a"
+   },
+   {
+    "tipo": "Guarda-redes 3",
+    "desc": "Todo azul-turquesa; há outro todo magenta",
+    "camisola": {
+     "base": "#5cc9cf",
+     "manga": "#5cc9cf",
+     "gola": "#5cc9cf"
+    },
+    "calcao": "#5cc9cf",
+    "meias": "#5cc9cf"
+   }
+  ],
+  "pecas": {},
+  "marca": null,
+  "fonte": "loja oficial do clube e fotografias de jogo em fcfamalicao.pt e fcvizela.pt, 2026/27"
+ },
+ {
+  "clube": "Vitória FC",
+  "siglas": [
+   "NAC-VFC"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Azul com gola e punhos azul-escuros",
+    "camisola": {
+     "base": "#2a49c0",
+     "manga": "#2a49c0",
+     "gola": "#2a2f5c"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Amarelo com gola e punhos pretos",
+    "camisola": {
+     "base": "#f3c22b",
+     "manga": "#f3c22b",
+     "gola": "#17181a"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes 3",
+    "desc": "Preto com padrão discreto",
+    "camisola": {
+     "base": "#1f1f22",
+     "manga": "#1f1f22",
+     "gola": "#1f1f22"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "pecas": {},
+  "marca": null,
+  "fonte": "loja oficial do clube, 2026/27"
+ },
+ {
+  "clube": "Estrela da Amadora",
+  "siglas": [
+   "S23-AMA",
+   "S27-EST",
+   "S29-AMA"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo azul-turquesa, nos seniores",
+    "camisola": {
+     "base": "#6cc3cf",
+     "manga": "#6cc3cf",
+     "gola": "#6cc3cf"
+    },
+    "calcao": "#6cc3cf",
+    "meias": "#6cc3cf"
+   }
+  ],
+  "pecas": {
+   "Riscas verdes e vermelhas escuras": {
+    "desc": "Riscas verdes e vermelhas escuras, calção branco e meias bordô na formação; os seniores usam calção bordô",
+    "calcao": "#ffffff",
+    "meias": "#4a1424"
+   },
+   "Branco com detalhes escuros": {
+    "desc": "Branco com detalhes escuros, calção branco, meias vermelhas; os seniores usam meias brancas",
+    "calcao": "#ffffff",
+    "meias": "#c8202f"
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em estrelamadora.pt, 2026/27"
+ },
+ {
+  "clube": "Varzim",
+  "siglas": [
+   "NAC-VAR"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Listas pretas e brancas, gola vermelha": {
+    "desc": "Listas pretas e brancas, gola vermelha, calção preto com bainha vermelha, meias brancas; também com meias pretas",
+    "calcao": "#17181a",
+    "meias": "#ffffff"
+   },
+   "Branco com dourado": {
+    "desc": "Branco-creme com dourado, calção e meias iguais",
+    "calcao": "#efe6cf",
+    "meias": "#efe6cf"
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em varzim.pt, 2026/27"
+ },
+ {
+  "clube": "Fafe",
+  "siglas": [
+   "NAC-FAF"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Roxo-escuro",
+    "camisola": {
+     "base": "#3d2a66",
+     "manga": "#3d2a66",
+     "gola": "#3d2a66"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "pecas": {
+   "Preto com dourado": {
+    "desc": "Preto com dourado, calção preto",
+    "calcao": "#17181a",
+    "meias": null
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em adfafe.pt, 2026/27"
+ },
+ {
+  "clube": "Vitória SC",
+  "siglas": [
+   "FEM-VSC",
+   "NAC-VSB"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Branco com ombros pretos": {
+    "desc": "Branco com ombros pretos, calção e meias brancos",
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   "Preto": {
+    "desc": "Todo preto",
+    "calcao": "#17181a",
+    "meias": "#17181a"
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em varzim.pt e fcvizela.pt, 2026/27"
+ },
+ {
+  "clube": "Leça",
+  "siglas": [
+   "NAC-LEC"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Preto com verde": {
+    "desc": "Preto com verde, calção e meias pretos",
+    "calcao": "#17181a",
+    "meias": "#17181a"
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em varzim.pt, 2026/27"
+ },
+ {
+  "clube": "Vianense",
+  "siglas": [
+   "NAC-VIA"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Listas azuis e brancas, gola preta": {
+    "desc": "Listas azuis e brancas, gola preta, calção branco",
+    "calcao": "#ffffff",
+    "meias": null
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em adfafe.pt, 2026/27"
+ },
+ {
+  "clube": "Felgueiras",
+  "siglas": [
+   "S23-FEL"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Branco com riscas azuis de contorno vermelho, gola e punhos azuis": {
+    "desc": "Branco com riscas azuis de contorno vermelho, gola e punhos azuis, calção e meias brancos",
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em fcvizela.pt e adfafe.pt, 2026/27"
+ },
+ {
+  "clube": "Marco 09",
+  "siglas": [
+   "NAC-MCO"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo amarelo",
+    "camisola": {
+     "base": "#e6e61e",
+     "manga": "#e6e61e",
+     "gola": "#e6e61e"
+    },
+    "calcao": "#e6e61e",
+    "meias": "#e6e61e"
+   }
+  ],
+  "pecas": {
+   "Vermelho com linhas finas brancas, gola branca": {
+    "desc": "Vermelho com linhas finas brancas, gola branca, calção e meias vermelhos",
+    "calcao": "#c8202f",
+    "meias": "#c8202f"
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em varzim.pt e fotografia da equipa (guarda-redes), 2026/27"
+ },
+ {
+  "clube": "Trofense",
+  "siglas": [
+   "NAC-TRO"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Vermelho com linhas finas brancas e azuis, gola azul": {
+    "desc": "Vermelho com linhas finas brancas e azuis, gola azul, calção azul-marinho, meias vermelhas",
+    "calcao": "#1b2a55",
+    "meias": "#c8202f"
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em varzim.pt, 2026/27"
+ },
+ {
+  "clube": "Feirense",
+  "siglas": [
+   "FEM-FEI",
+   "S15-FEI",
+   "S17-FEI",
+   "S19-FEI"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Bordô com gola e punhos amarelos": {
+    "desc": "Bordô com gola e punhos amarelos, calção e meias bordô",
+    "calcao": "#6b1d33",
+    "meias": "#6b1d33"
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em fcvizela.pt, 2026/27"
+ },
+ {
+  "clube": "Portimonense",
+  "siglas": [
+   "S15-POR",
+   "S23-POR",
+   "S27-POR",
+   "S29-POR"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo preto",
+    "camisola": {
+     "base": "#241f22",
+     "manga": "#241f22",
+     "gola": "#241f22"
+    },
+    "calcao": "#241f22",
+    "meias": "#241f22"
+   }
+  ],
+  "pecas": {},
+  "marca": null,
+  "fonte": "fotografias de jogo em fcvizela.pt, 2026/27"
+ },
+ {
+  "clube": "Mirandela",
+  "siglas": [
+   "F29-MIR",
+   "S2-MIR",
+   "S29-MIR"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Verde-água, calção e meias cinzento-escuros, nos Sub-15",
+    "camisola": {
+     "base": "#2fbfa6",
+     "manga": "#2fbfa6",
+     "gola": "#2fbfa6"
+    },
+    "calcao": "#3a3f4a",
+    "meias": "#3a3f4a"
+   }
+  ],
+  "pecas": {},
+  "marca": null,
+  "fonte": "fotografias de jogo em fcvizela.pt, 2026/27"
+ },
+ {
+  "clube": "Despertar",
+  "siglas": [
+   "S2-DES",
+   "S27-DES"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {},
+  "marca": null,
+  "fonte": "fotografias de jogo em estrelamadora.pt, 2026/27"
+ },
+ {
+  "clube": "Sintrense",
+  "siglas": [
+   "NAC-SIN"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Principal",
+    "desc": "Todo amarelo",
+    "camisola": {
+     "base": "#f0bd1c",
+     "manga": "#f0bd1c",
+     "gola": "#f0bd1c"
+    },
+    "calcao": "#f0bd1c",
+    "meias": "#f0bd1c"
+   }
+  ],
+  "pecas": {},
+  "marca": null,
+  "fonte": "fotografias de jogo em amorafcsad.pt, 2026/27"
+ },
+ {
+  "clube": "Lagoa",
+  "siglas": [
+   "NAC-LAG"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Dourado e preto (2025/26)": {
+    "desc": "Amarelo com preto, calção preto, meias amarelas",
+    "calcao": "#17181a",
+    "meias": "#f3cf1f",
+    "camisola": {
+     "base": "#f3cf1f",
+     "manga": "#f3cf1f",
+     "gola": "#17181a"
+    }
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em amorafcsad.pt, 2026/27"
+ },
+ {
+  "clube": "Juv. Lajense",
+  "siglas": [
+   "NAC-LAJ"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Amarelo e branco (2025/26)": {
+    "desc": "Branco com amarelo, calção e meias amarelos",
+    "calcao": "#f0bd1c",
+    "meias": "#f0bd1c",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff",
+     "degrade": "#f0bd1c"
+    }
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em amorafcsad.pt, 2026/27"
+ },
+ {
+  "clube": "Portel",
+  "siglas": [
+   "NAC-POR"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Branco com faixas vermelha, amarela e azul no peito, calção azul, meias da cor do calção": {
+    "desc": "Branco com faixas vermelha, amarela e azul no peito, calção azul, meias brancas",
+    "calcao": "#1f3f8f",
+    "meias": "#ffffff"
+   },
+   "Branco com faixas vermelha, amarela e azul no peito, calção azul": {
+    "desc": "Branco com faixas vermelha, amarela e azul no peito, calção azul, meias brancas",
+    "calcao": "#1f3f8f",
+    "meias": "#ffffff"
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em amorafcsad.pt, 2026/27"
+ },
+ {
+  "clube": "Serpa",
+  "siglas": [
+   "NAC-SRP"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Listas verdes e brancas, calção verde (2025/26), meias da cor do calção": {
+    "desc": "Listas verdes e brancas, calção e meias verdes",
+    "calcao": "#12803f",
+    "meias": "#12803f"
+   },
+   "Listas verdes e brancas, calção verde (2025/26)": {
+    "desc": "Listas verdes e brancas, calção e meias verdes",
+    "calcao": "#12803f",
+    "meias": "#12803f"
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em amorafcsad.pt, 2026/27"
+ },
+ {
+  "clube": "Alcochetense",
+  "siglas": [
+   "NAC-ALC"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Faixas verdes e brancas, calção branco, meias da cor do calção": {
+    "desc": "Faixas verdes e brancas, calção branco, meias às listas verdes e brancas",
+    "calcao": "#ffffff",
+    "meias": "#12803f"
+   },
+   "Faixas verdes e brancas, calção branco": {
+    "desc": "Faixas verdes e brancas, calção branco, meias às listas verdes e brancas",
+    "calcao": "#ffffff",
+    "meias": "#12803f"
+   }
+  },
+  "marca": null,
+  "fonte": "fotografias de jogo em amorafcsad.pt, 2026/27"
+ },
+ {
+  "clube": "UD Sampedrense",
+  "siglas": [
+   "F29-SAM"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Macron",
+  "fonte": "Marca segundo a ficha do zerozero"
+ },
+ {
+  "clube": "ADC Lobão",
+  "siglas": [
+   "FEM-LOB"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com remates azul-claros, calção branco, meias brancas",
+    "camisola": {
+     "base": "#f6f6f8",
+     "manga": "#f6f6f8",
+     "gola": "#7cc4ea"
+    },
+    "calcao": "#f6f6f8",
+    "meias": "#f6f6f8"
+   }
+  ],
+  "marca": null,
+  "fonte": "fotografia do jogo com o FC Arouca, na Taça de Portugal, em outubro de 2026 (Discurso Directo)"
+ }
+]

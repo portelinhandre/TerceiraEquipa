@@ -1,0 +1,530 @@
+[
+{
+"j": 12,
+"data": "2027-01-10",
+"casa": "ALM",
+"fora": "ZAM",
+"campo": "Campo por confirmar",
+"hora": "15h00"
+},
+{
+"j": 12,
+"data": "2027-01-10",
+"casa": "BAN",
+"fora": "VIN",
+"campo": "Complexo Desportivo Avelino Costa Rodrigues, Baixa da Banheira",
+"hora": "15h00"
+},
+{
+"j": 12,
+"data": "2027-01-10",
+"casa": "BMA",
+"fora": "FAB",
+"campo": "Campo do Beira Mar AC, Cacilhas",
+"hora": "15h00"
+},
+{
+"j": 12,
+"data": "2027-01-10",
+"casa": "CRI",
+"fora": "TRA",
+"campo": "Parque Desportivo Artur Ferreira Gouveia, Alhos Vedros",
+"hora": "15h00"
+},
+{
+"j": 12,
+"data": "2027-01-10",
+"casa": "PAI",
+"fora": "SCM",
+"campo": "Estádio Vale da Abelha, Paio Pires",
+"hora": "15h00"
+},
+{
+"j": 12,
+"data": "2027-01-10",
+"casa": "QTC",
+"fora": "ARR",
+"campo": "Campo António Xavier de Lima, Quinta do Conde",
+"hora": "15h00"
+},
+{
+"j": 13,
+"data": "2027-01-17",
+"casa": "ALM",
+"fora": "ARR",
+"campo": "Campo por confirmar",
+"hora": "15h30"
+},
+{
+"j": 13,
+"data": "2027-01-17",
+"casa": "FAB",
+"fora": "CRI",
+"campo": "Estádio Alfredo da Silva, Lavradio",
+"hora": "15h30"
+},
+{
+"j": 13,
+"data": "2027-01-17",
+"casa": "SCM",
+"fora": "BAN",
+"campo": "Complexo Municipal, Vale da Amoreira",
+"hora": "15h30"
+},
+{
+"j": 13,
+"data": "2027-01-17",
+"casa": "TRA",
+"fora": "QTC",
+"campo": "Campo Pepita, Trafaria",
+"hora": "15h30"
+},
+{
+"j": 13,
+"data": "2027-01-17",
+"casa": "VIN",
+"fora": "BMA",
+"campo": "Campo da Quinta da Carvalheira, Alhos Vedros",
+"hora": "15h30"
+},
+{
+"j": 13,
+"data": "2027-01-17",
+"casa": "ZAM",
+"fora": "PAI",
+"campo": "Campo da ACRUTZ, Zambujal",
+"hora": "15h30"
+},
+{
+"j": 14,
+"data": "2027-01-24",
+"casa": "ALM",
+"fora": "QTC",
+"campo": "Campo por confirmar",
+"hora": "15h30"
+},
+{
+"j": 14,
+"data": "2027-01-24",
+"casa": "BAN",
+"fora": "ZAM",
+"campo": "Complexo Desportivo Avelino Costa Rodrigues, Baixa da Banheira",
+"hora": "15h30"
+},
+{
+"j": 14,
+"data": "2027-01-24",
+"casa": "BMA",
+"fora": "SCM",
+"campo": "Campo do Beira Mar AC, Cacilhas",
+"hora": "15h30"
+},
+{
+"j": 14,
+"data": "2027-01-24",
+"casa": "CRI",
+"fora": "VIN",
+"campo": "Parque Desportivo Artur Ferreira Gouveia, Alhos Vedros",
+"hora": "15h30"
+},
+{
+"j": 14,
+"data": "2027-01-24",
+"casa": "FAB",
+"fora": "TRA",
+"campo": "Estádio Alfredo da Silva, Lavradio",
+"hora": "15h30"
+},
+{
+"j": 14,
+"data": "2027-01-24",
+"casa": "PAI",
+"fora": "ARR",
+"campo": "Estádio Vale da Abelha, Paio Pires",
+"hora": "15h30"
+},
+{
+"j": 15,
+"data": "2027-02-07",
+"casa": "ARR",
+"fora": "BAN",
+"campo": "Campo da Boa Hora, Arrentela",
+"hora": "15h30"
+},
+{
+"j": 15,
+"data": "2027-02-07",
+"casa": "QTC",
+"fora": "PAI",
+"campo": "Campo António Xavier de Lima, Quinta do Conde",
+"hora": "15h30"
+},
+{
+"j": 15,
+"data": "2027-02-07",
+"casa": "SCM",
+"fora": "CRI",
+"campo": "Complexo Municipal, Vale da Amoreira",
+"hora": "15h30"
+},
+{
+"j": 15,
+"data": "2027-02-07",
+"casa": "TRA",
+"fora": "ALM",
+"campo": "Campo Pepita, Trafaria",
+"hora": "15h30"
+},
+{
+"j": 15,
+"data": "2027-02-07",
+"casa": "VIN",
+"fora": "FAB",
+"campo": "Campo da Quinta da Carvalheira, Alhos Vedros",
+"hora": "15h30"
+},
+{
+"j": 15,
+"data": "2027-02-07",
+"casa": "ZAM",
+"fora": "BMA",
+"campo": "Campo da ACRUTZ, Zambujal",
+"hora": "15h30"
+},
+{
+"j": 16,
+"data": "2027-02-14",
+"casa": "BAN",
+"fora": "QTC",
+"campo": "Complexo Desportivo Avelino Costa Rodrigues, Baixa da Banheira",
+"hora": "15h30"
+},
+{
+"j": 16,
+"data": "2027-02-14",
+"casa": "BMA",
+"fora": "ARR",
+"campo": "Campo do Beira Mar AC, Cacilhas",
+"hora": "15h30"
+},
+{
+"j": 16,
+"data": "2027-02-14",
+"casa": "CRI",
+"fora": "ZAM",
+"campo": "Parque Desportivo Artur Ferreira Gouveia, Alhos Vedros",
+"hora": "15h30"
+},
+{
+"j": 16,
+"data": "2027-02-14",
+"casa": "FAB",
+"fora": "SCM",
+"campo": "Estádio Alfredo da Silva, Lavradio",
+"hora": "15h30"
+},
+{
+"j": 16,
+"data": "2027-02-14",
+"casa": "PAI",
+"fora": "ALM",
+"campo": "Estádio Vale da Abelha, Paio Pires",
+"hora": "15h30"
+},
+{
+"j": 16,
+"data": "2027-02-14",
+"casa": "VIN",
+"fora": "TRA",
+"campo": "Campo da Quinta da Carvalheira, Alhos Vedros",
+"hora": "15h30"
+},
+{
+"j": 17,
+"data": "2027-02-28",
+"casa": "ALM",
+"fora": "BAN",
+"campo": "Campo por confirmar",
+"hora": "15h30"
+},
+{
+"j": 17,
+"data": "2027-02-28",
+"casa": "ARR",
+"fora": "CRI",
+"campo": "Campo da Boa Hora, Arrentela",
+"hora": "15h30"
+},
+{
+"j": 17,
+"data": "2027-02-28",
+"casa": "QTC",
+"fora": "BMA",
+"campo": "Campo António Xavier de Lima, Quinta do Conde",
+"hora": "15h30"
+},
+{
+"j": 17,
+"data": "2027-02-28",
+"casa": "SCM",
+"fora": "VIN",
+"campo": "Complexo Municipal, Vale da Amoreira",
+"hora": "15h30"
+},
+{
+"j": 17,
+"data": "2027-02-28",
+"casa": "TRA",
+"fora": "PAI",
+"campo": "Campo Pepita, Trafaria",
+"hora": "15h30"
+},
+{
+"j": 17,
+"data": "2027-02-28",
+"casa": "ZAM",
+"fora": "FAB",
+"campo": "Campo da ACRUTZ, Zambujal",
+"hora": "15h30"
+},
+{
+"j": 18,
+"data": "2027-03-07",
+"casa": "BAN",
+"fora": "PAI",
+"campo": "Complexo Desportivo Avelino Costa Rodrigues, Baixa da Banheira",
+"hora": "15h30"
+},
+{
+"j": 18,
+"data": "2027-03-07",
+"casa": "BMA",
+"fora": "ALM",
+"campo": "Campo do Beira Mar AC, Cacilhas",
+"hora": "15h30"
+},
+{
+"j": 18,
+"data": "2027-03-07",
+"casa": "CRI",
+"fora": "QTC",
+"campo": "Parque Desportivo Artur Ferreira Gouveia, Alhos Vedros",
+"hora": "15h30"
+},
+{
+"j": 18,
+"data": "2027-03-07",
+"casa": "FAB",
+"fora": "ARR",
+"campo": "Estádio Alfredo da Silva, Lavradio",
+"hora": "15h30"
+},
+{
+"j": 18,
+"data": "2027-03-07",
+"casa": "SCM",
+"fora": "TRA",
+"campo": "Complexo Municipal, Vale da Amoreira",
+"hora": "15h30"
+},
+{
+"j": 18,
+"data": "2027-03-07",
+"casa": "VIN",
+"fora": "ZAM",
+"campo": "Campo da Quinta da Carvalheira, Alhos Vedros",
+"hora": "15h30"
+},
+{
+"j": 19,
+"data": "2027-03-14",
+"casa": "ALM",
+"fora": "CRI",
+"campo": "Campo por confirmar",
+"hora": "15h30"
+},
+{
+"j": 19,
+"data": "2027-03-14",
+"casa": "ARR",
+"fora": "VIN",
+"campo": "Campo da Boa Hora, Arrentela",
+"hora": "15h30"
+},
+{
+"j": 19,
+"data": "2027-03-14",
+"casa": "PAI",
+"fora": "BMA",
+"campo": "Estádio Vale da Abelha, Paio Pires",
+"hora": "15h30"
+},
+{
+"j": 19,
+"data": "2027-03-14",
+"casa": "QTC",
+"fora": "FAB",
+"campo": "Campo António Xavier de Lima, Quinta do Conde",
+"hora": "15h30"
+},
+{
+"j": 19,
+"data": "2027-03-14",
+"casa": "TRA",
+"fora": "BAN",
+"campo": "Campo Pepita, Trafaria",
+"hora": "15h30"
+},
+{
+"j": 19,
+"data": "2027-03-14",
+"casa": "ZAM",
+"fora": "SCM",
+"campo": "Campo da ACRUTZ, Zambujal",
+"hora": "15h30"
+},
+{
+"j": 20,
+"data": "2027-03-21",
+"casa": "BMA",
+"fora": "BAN",
+"campo": "Campo do Beira Mar AC, Cacilhas",
+"hora": "15h30"
+},
+{
+"j": 20,
+"data": "2027-03-21",
+"casa": "CRI",
+"fora": "PAI",
+"campo": "Parque Desportivo Artur Ferreira Gouveia, Alhos Vedros",
+"hora": "15h30"
+},
+{
+"j": 20,
+"data": "2027-03-21",
+"casa": "FAB",
+"fora": "ALM",
+"campo": "Estádio Alfredo da Silva, Lavradio",
+"hora": "15h30"
+},
+{
+"j": 20,
+"data": "2027-03-21",
+"casa": "SCM",
+"fora": "ARR",
+"campo": "Complexo Municipal, Vale da Amoreira",
+"hora": "15h30"
+},
+{
+"j": 20,
+"data": "2027-03-21",
+"casa": "VIN",
+"fora": "QTC",
+"campo": "Campo da Quinta da Carvalheira, Alhos Vedros",
+"hora": "15h30"
+},
+{
+"j": 20,
+"data": "2027-03-21",
+"casa": "ZAM",
+"fora": "TRA",
+"campo": "Campo da ACRUTZ, Zambujal",
+"hora": "15h30"
+},
+{
+"j": 21,
+"data": "2027-04-04",
+"casa": "ALM",
+"fora": "VIN",
+"campo": "Campo por confirmar",
+"hora": "16h00"
+},
+{
+"j": 21,
+"data": "2027-04-04",
+"casa": "ARR",
+"fora": "ZAM",
+"campo": "Campo da Boa Hora, Arrentela",
+"hora": "16h00"
+},
+{
+"j": 21,
+"data": "2027-04-04",
+"casa": "BAN",
+"fora": "CRI",
+"campo": "Complexo Desportivo Avelino Costa Rodrigues, Baixa da Banheira",
+"hora": "16h00"
+},
+{
+"j": 21,
+"data": "2027-04-04",
+"casa": "BMA",
+"fora": "TRA",
+"campo": "Campo do Beira Mar AC, Cacilhas",
+"hora": "16h00"
+},
+{
+"j": 21,
+"data": "2027-04-04",
+"casa": "PAI",
+"fora": "FAB",
+"campo": "Estádio Vale da Abelha, Paio Pires",
+"hora": "16h00"
+},
+{
+"j": 21,
+"data": "2027-04-04",
+"casa": "QTC",
+"fora": "SCM",
+"campo": "Campo António Xavier de Lima, Quinta do Conde",
+"hora": "16h00"
+},
+{
+"j": 22,
+"data": "2027-04-11",
+"casa": "ALM",
+"fora": "SCM",
+"campo": "Campo por confirmar",
+"hora": "16h00"
+},
+{
+"j": 22,
+"data": "2027-04-11",
+"casa": "CRI",
+"fora": "BMA",
+"campo": "Parque Desportivo Artur Ferreira Gouveia, Alhos Vedros",
+"hora": "16h00"
+},
+{
+"j": 22,
+"data": "2027-04-11",
+"casa": "FAB",
+"fora": "BAN",
+"campo": "Estádio Alfredo da Silva, Lavradio",
+"hora": "16h00"
+},
+{
+"j": 22,
+"data": "2027-04-11",
+"casa": "TRA",
+"fora": "ARR",
+"campo": "Campo Pepita, Trafaria",
+"hora": "16h00"
+},
+{
+"j": 22,
+"data": "2027-04-11",
+"casa": "VIN",
+"fora": "PAI",
+"campo": "Campo da Quinta da Carvalheira, Alhos Vedros",
+"hora": "16h00"
+},
+{
+"j": 22,
+"data": "2027-04-11",
+"casa": "ZAM",
+"fora": "QTC",
+"campo": "Campo da ACRUTZ, Zambujal",
+"hora": "16h00"
+}
+]
