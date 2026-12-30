@@ -44,7 +44,9 @@ const jogosDe=(P,T)=>[...P.filter(p=>/^(1|2a|2b)$/.test(p.id)),...(T?[{id:T.id,p
  (p.taca||[...Object.values(p.equipas).flatMap(e=>e.proximos||[]),...p.proxima||[]]).forEach(g=>poe(g,`jogo/${g.casa}/${g.fora}`));Object.entries(p.jogos).forEach(([id,g])=>poe(g,id));return[...m.values()]});
 /* As nomeações estão em nomeacoes.json, iguais para toda a gente. Quem tem a chave do GitHub junta-lhes o PDF da semana.
    O que ainda não chegou ao ficheiro fica neste aparelho; entre duas versões do mesmo jogo vale a mais recente (em). */
-const SIT='nomeacoes',CHV='gh:nomeacoes',FIC='https://api.github.com/repos/portelinhandre/Scouting/contents/nomeacoes.json',ch=g=>[g.casa,g.fora,g.data].join('|');let mem=null,pub={};
+const SIT='nomeacoes',CHV='gh:nomeacoes',
+ /* A conta e o repositório saem do endereço do site, para nada ter de mudar se ele mudar de sítio. */
+ LOC=globalThis.location||{hostname:'',pathname:''},[CONTA,REPO]=(h=>h.endsWith('.github.io')?[h.split('.')[0],(s=>s&&!s.includes('.')?s:h)(LOC.pathname.split('/')[1])]:['terceiraequipa','TerceiraEquipa'])(LOC.hostname),FIC=`https://api.github.com/repos/${CONTA}/${REPO}/contents/nomeacoes.json`,ch=g=>[g.casa,g.fora,g.data].join('|');let mem=null,pub={};
 const minhas=()=>{try{return JSON.parse(localStorage.getItem(SIT))||mem||{}}catch{return mem||{}}},poeM=T=>{mem=T;try{Object.keys(T).length?localStorage.setItem(SIT,JSON.stringify(T)):localStorage.removeItem(SIT)}catch{}};
 const une=(a,b)=>{const T={...a};for(const k in b)if(!T[k]||(b[k].em||'')>(T[k].em||''))T[k]=b[k];return T};
 const chave=()=>{try{return localStorage.getItem(CHV)||''}catch{return''}},todas=()=>chave()?une(pub,minhas()):pub;
@@ -59,7 +61,7 @@ const pede=(k,o={})=>fetch(FIC,{...o,cache:'no-store',headers:{Accept:'applicati
 const erro=r=>r.status===401?'chave':r.status===403||r.status===404?'acesso':'github';
 /* Lê primeiro a versão mais recente e só acrescenta. Se entretanto o ficheiro mudou, tenta de novo. */
 async function grava(vez=0){const k=chave(),m=minhas();if(!k)throw'chave';if(!Object.keys(m).length)return 0;
- const r=await pede(k);if(!r.ok)throw erro(r);const a=await r.json(),J=JSON.parse(deB64(a.content)),T=une(J.jogos||{},m),q={name:'Scouting',email:'nomeacoes@portelinhandre.github.io'};
+ const r=await pede(k);if(!r.ok)throw erro(r);const a=await r.json(),J=JSON.parse(deB64(a.content)),T=une(J.jogos||{},m),q={name:'Terceira Equipa',email:'nomeacoes@terceiraequipa.github.io'};
  const w=await pede(k,{method:'PUT',body:JSON.stringify({message:'Nomeações da semana',content:b64(JSON.stringify({atualizado:new Date().toISOString().slice(0,10),jogos:T},null,1)+'\n'),sha:a.sha,committer:q,author:q})});
  if((w.status===409||w.status===422)&&vez<2)return grava(vez+1);if(!w.ok)throw erro(w);const n=Object.keys(m).length;pub=T;return n}
 /* Só guarda a chave se o GitHub a aceitar. */
@@ -70,5 +72,5 @@ async function abrePdf(ficheiro){const P=await import('./pdfjs/pdf.min.js');P.Gl
  const T=P.getDocument({data:new Uint8Array(await ficheiro.arrayBuffer()),disableFontFace:true,useSystemFonts:false,useWasm:false}),d=await T.promise,R=[];
  try{for(let n=1;n<=d.numPages;n++){const p=await d.getPage(n),h=p.view[3];R.push((await p.getTextContent()).items.filter(i=>i.str).map(i=>({x:i.transform[4],y:h-i.transform[5],t:i.str})));p.cleanup()}}finally{T.destroy()}
  return lerNomeacoes(R)}
-g.NOM={pessoa,lugar,lerNomeacoes,naPlataforma,jogosDe,junta,de,todas,abrePdf,limpa,poe,carrega,grava,liga,desliga,chave,porGravar};
+g.NOM={pessoa,lugar,lerNomeacoes,naPlataforma,jogosDe,junta,de,todas,abrePdf,limpa,poe,carrega,grava,liga,desliga,chave,porGravar,CONTA,REPO};
 })(globalThis);
