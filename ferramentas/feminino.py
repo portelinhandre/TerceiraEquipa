@@ -179,5 +179,7 @@ if TN:
                 if k in jgs:
                     si,n,adv,js,z=jgs[k];e['f3']=dict(id=TN['id'],si=si,serie=None,adv=adv,jogos=js)
                     if z['j']: e['f3']['reg']=z
+from tacasfem import tacas   # Taça da Liga e Taça de Portugal
+TF,er_=tacas(out,hoje);erros+=er_;x.setdefault('fase3',[]).extend(TF)
 if erros: print('ERRO:','\n'.join(erros));sys.exit(1)
 json.dump(dict(atualizado=hoje,provas=out,**x),open(os.path.join(R,'feminino.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'));print('escrito')

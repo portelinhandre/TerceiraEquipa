@@ -438,3 +438,10 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - Notas com contagens datadas (amarelos do Vasco da Gama e de Ruan Pablo, a 27/12/2026): apaga-as ou atualiza-as quando saírem números novos.
 - Dias e horas de jogos futuros (30/12/2026): comparar todas as segundas com `https://www.betexplorer.com/football/portugal/<prova>/fixtures/` (sem `?`), provas `liga-3`, `campeonato-de-portugal-group-a` a `-d`, `liga-next-gen-u23`, `liga-bpi-women`, `campeonato-nacional-u19`. A página mostra UTC+1: até 27/03 tira-se uma hora; depois da mudança da hora fica igual a Lisboa. O Real SC dessa página é o Real Massamá. Os jogos com dia ou hora mudados vão para `marcados` (`base/nacional.json`) e para `fase2.campeao.jogos` (`base/sub23.json`). Quando a FPF confirmar a 15.ª à 18.ª jornada da Liga 3, tirar a frase "por confirmar" de `ferramentas/nacional.py`; o mesmo em `ferramentas/sub23.py`.
 - Sanjoanense-Estrela da Calheta: uma fonte troca a casa dos jogos de 10/1 e 17/4/2027 e outra mantém. Por confirmar; está nas notas das duas equipas (`base/nacional.json`).
+
+## Taça da Liga e Taça de Portugal femininas
+
+- Dados em `base/tacas_fem.json`; gera-as `ferramentas/tacasfem.py`, chamado pelo `feminino.py`. Fonte dos jogos: betexplorer, `taca-da-liga-women` e `taca-de-portugal-women` (`/results/` e `/fixtures/`; mostra UTC+1).
+- Todas as segundas: preencher os resultados novos e rever dias e horas. Na Taça de Portugal, juntar a ronda seguinte quando for conhecida. Um empate decidido nos penáltis dá erro de propósito: é preciso indicar quem passou e adaptar o `tacasfem.py`.
+- As taças não entram nos números do campeonato. Ficam em Provas, Feminino, Taças, e na página de cada equipa, em Taças.
+- Por confirmar, à espera do regulamento de 2026/27: desempates, prolongamento, tempo de jogo e substituições, e as datas das meias-finais e da final da Taça da Liga. O Benfica–FC Porto aparece a 9/1 em duas fontes e a 10/1 noutra.

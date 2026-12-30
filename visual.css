@@ -147,3 +147,5 @@
 @media(max-width:640px){.lu2{display:none}}
 /* Aviso do endereço antigo. */
 .mud{display:block;padding:13px max(5vw,16px);background:var(--sol);color:#13201f;text-align:center;text-decoration:none}.mud span{text-decoration:underline;text-underline-offset:4px;white-space:nowrap}@media print{.mud{display:none}}
+/* Seis divisões no feminino: no telemóvel ficam em duas linhas de três. */
+@media(max-width:560px){.pvs .v-esc:has(a:nth-child(6)){display:grid;grid-template-columns:repeat(3,1fr)}.pvs .v-esc:has(a:nth-child(6)) a:nth-child(4){border-left:0}.pvs .v-esc:has(a:nth-child(6)) a:nth-child(n+4){border-top:1px solid var(--mut)}}
