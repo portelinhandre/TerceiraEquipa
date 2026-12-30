@@ -1,1 +1,245 @@
-{"atualizado":null,"jogos":{}}
+{
+ "atualizado": "2026-12-30",
+ "jogos": {
+  "Amora B|Pescadores|2026-12-20": {
+   "numero": "111.00.089.0",
+   "data": "2026-12-20",
+   "hora": "18:00",
+   "campo": "Parque do Serrado, Amora",
+   "nomes": {
+    "A": "Rodrigo Esteves",
+    "AA1": "Arthur Silva",
+    "AA2": "Diogo Jorge"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Comércio e Indústria|União Santiago|2026-12-20": {
+   "numero": "111.00.090.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Campo Bela Vista, Setúbal",
+   "nomes": {
+    "A": "Gonçalo Silva Nunes",
+    "AA1": "Tomás Jorge",
+    "AA2": "Daniel Patricio"
+   },
+   "obs": [
+    "Anibal Guerreiro"
+   ],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Barreirense|Grandolense|2026-12-20": {
+   "numero": "111.00.091.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Campo Verderena, Barreiro",
+   "nomes": {
+    "A": "Joel Martins",
+    "AA1": "Ivan Martins",
+    "AA2": "Oleksandr Chyzhemskyy"
+   },
+   "obs": [
+    "Sergio Lobo"
+   ],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Sesimbra|Palmelense|2026-12-20": {
+   "numero": "111.00.092.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Estádio Vila Amália, Sesimbra",
+   "nomes": {
+    "A": "Miguel Bento",
+    "AA1": "Rafael Ressurreicao",
+    "AA2": "Rodrigo Cabral"
+   },
+   "obs": [
+    "Henrique Pires"
+   ],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Moitense|Seixal 1925|2026-12-20": {
+   "numero": "111.00.093.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Juncal Desportos, Moita",
+   "nomes": {
+    "A": "Pedro Contumelias",
+    "AA1": "Tiago Calha",
+    "AA2": "João Santos"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Cova da Piedade|Alfarim|2026-12-20": {
+   "numero": "111.00.094.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Estadio Municipal José Martins Vieira, Almada",
+   "nomes": {
+    "A": "Orlando Coelho",
+    "AA1": "David Bexiga",
+    "AA2": "Pedro Baltazar"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Lagameças|CO Montijo|2026-12-20": {
+   "numero": "111.00.095.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Campo A C Esteves, Lagameças",
+   "nomes": {
+    "A": "Lucas Feijao",
+    "AA1": "Tiago Silva",
+    "AA2": "Diogo Fernandes"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Charneca de Caparica|Vasco da Gama|2026-12-20": {
+   "numero": "111.00.096.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Campo Cassapo, Charneca da Caparica",
+   "nomes": {
+    "A": "Henrique Carvalho",
+    "AA1": "David Soares",
+    "AA2": "Martim Rocha"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Afonsoeirense|Melidense|2026-12-20": {
+   "numero": "112.03.041.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Campo Municipal do Afonsoeiro, Montijo",
+   "nomes": {
+    "A": "Pedro Modesto",
+    "AA1": "André Silva",
+    "AA2": "Duarte Moita"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Alvaladense|Pinhalnovense|2026-12-20": {
+   "numero": "112.03.042.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Campo de Jogos - Municipal de Alvalade, Alvalade do Sado",
+   "nomes": {
+    "A": "Joao Marques",
+    "AA1": "Alexandre Farinha",
+    "AA2": "Artur Fino"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Samouquense|Alcochetense|2026-12-20": {
+   "numero": "112.03.043.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Estadio Municipal Samouco, Samouco",
+   "nomes": {
+    "A": "André Dias",
+    "AA1": "Duarte Cego",
+    "AA2": "Jaime Antunes"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Carvalhal|Águas de Moura|2026-12-20": {
+   "numero": "112.03.044.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Parque Desportivo do Carvalhal, Carvalhal",
+   "nomes": {
+    "A": "Andre Pessoa",
+    "AA1": "Joao Rodrigues",
+    "AA2": "Tiago Mendes"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Quintajense|Bairro do Olival|2026-12-20": {
+   "numero": "112.03.045.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Campo Leonel Martins, Quinta do Anjo - Palmela",
+   "nomes": {
+    "A": "Tiago Viegas",
+    "AA1": "Luis Jose",
+    "AA2": "Rodrigo Pronto"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Banheirense|Beira Mar de Almada|2026-12-20": {
+   "numero": "112.04.049.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Avelino Costa Rodrigues",
+   "nomes": {
+    "A": "Rodrigo Ferreira",
+    "AA1": "Tomas Mira",
+    "AA2": "Rodrigo Amarelo"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Almada|Desportivo Fabril|2026-12-20": {
+   "numero": "112.04.051.0",
+   "data": "2026-12-20",
+   "hora": "18:00",
+   "campo": "Campo Cassapo, Charneca da Caparica",
+   "nomes": {
+    "A": "Guilherme Pinto",
+    "AA1": "Andre Leiroa",
+    "AA2": "Afonso Almeida"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Quinta do Conde|Vinhense|2026-12-20": {
+   "numero": "112.04.052.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Campo António Xavier Lima, Quinta do Conde",
+   "nomes": {
+    "A": "Alexandre Fernandes",
+    "AA1": "Rui Silva",
+    "AA2": "Daniel Simões"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Arrentela|SC Moitense|2026-12-20": {
+   "numero": "112.04.053.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Campo BOA Hora, Arrentela",
+   "nomes": {
+    "A": "Beatriz Sebastiao",
+    "AA1": "Fernando Borges",
+    "AA2": "Joao Calvario"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  },
+  "Trafaria|Zambujalense|2026-12-20": {
+   "numero": "112.04.054.0",
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "campo": "Campo Pepita, Trafaria",
+   "nomes": {
+    "A": "Ricardo Ribeirinho",
+    "AA1": "Francisco Dias",
+    "AA2": "Carlos Azedo"
+   },
+   "obs": [],
+   "em": "2026-12-30T19:32:07.307Z"
+  }
+ }
+}
