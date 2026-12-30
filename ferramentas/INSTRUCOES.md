@@ -60,7 +60,7 @@ Campos opcionais da camisola: `riscas` (verticais), `aneis` (horizontais), `faix
 - `#1`, `#2a` e `#2b` são as provas; a sigla abre a equipa e `#j11-alv-agm` o jogo.
 - `exportar.js` faz o PDF e o PowerPoint a partir de `dados.json`, no momento do download. Não há ficheiros para refazer à segunda-feira: basta `dados.json`. Só se mexe em `exportar.js` se mudar o formato dos dados. `fontes.js` traz os tipos de letra do PDF.
 - O download usa a função `downloads` declarada no artifact. Não a retires.
-- Há uma cópia em https://portelinhandre.github.io/Scouting/ (repositório portelinhandre/Scouting, ramo main), onde qualquer pessoa pode descarregar. Leva os mesmos ficheiros alterados. Quem não pode descarregar no artifact vê um link para lá.
+- O site está em https://portelinhandre.github.io/TerceiraEquipa/ (repositório portelinhandre/TerceiraEquipa, ramo main), onde qualquer pessoa pode descarregar. Leva os mesmos ficheiros alterados. Quem não pode descarregar no artifact vê um link para lá.
 
 ## Liga Next Gen, sub-23 (FPF; antiga Liga Revelação)
 
@@ -432,4 +432,4 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - Fichas dos jogos: `base/taca_fichas.json`, lidas no Jornal de Desporto, no formato de `base/jogos.json` mas sem data nem resultado (vêm de `taca_afs.json`). Chave CASA-FORA nos grupos e `E1` a `E15` nas eliminatórias. `em_campo` é o resultado em campo quando o oficial é outro; `sem_ficha` quando não há ficha. O motor confirma os onzes e que os marcadores dão o resultado; um golo sem autor leva `nome` e `min` a null. Usa a grafia dos nomes das fichas do campeonato. Rota `#ta-casa-fora`. `sem_suplentes` quando não se sabe quem entrou; `ordem_incerta` quando não se sabe a ordem de dois golos.
 - Os jogos da Taça entram nas nomeações e no caderno do observador (`NOM.jogosDe(provas, taça)`).
 - "Observar este jogo" só aparece nos jogos da AF Setúbal (1.ª, 2.ª A, 2.ª B e Taça); nas provas da FPF e no feminino não há observação (pedido do utilizador). A regra está em `botObs`.
-- **Nome da plataforma: "Terceira Equipa"** (escolha do utilizador; no ícone do telemóvel "3.ª Equipa"). O repositório e o endereço continuam "Scouting". Os ficheiros descarregados mantêm "Scouting <equipa>", para não se ler "terceira equipa do clube".
+- **Nome da plataforma: "Terceira Equipa"** (escolha do utilizador; no ícone do telemóvel "3.ª Equipa"). O repositório é `portelinhandre/TerceiraEquipa` e o endereço https://portelinhandre.github.io/TerceiraEquipa/; o antigo `portelinhandre/Scouting` só tem o aviso de mudança (`tema.js` e `mudar.html`, pelo caminho `/Scouting/`) e já não recebe dados. Os ficheiros descarregados mantêm "Scouting <equipa>", para não se ler "terceira equipa do clube".

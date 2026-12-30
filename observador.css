@@ -73,3 +73,4 @@ pre{font:15px/1.55 "Public Sans",sans-serif;white-space:pre-wrap;overflow-wrap:a
 .mud{display:block;padding:13px max(5vw,16px);background:var(--sol);color:#13201f;text-align:center;text-decoration:none}.mud span{text-decoration:underline;text-underline-offset:4px;white-space:nowrap}@media print{.mud{display:none}}
 .bt.p{background:var(--sol);border-color:var(--sol);color:#13201f}.pg ol{padding-left:22px;line-height:1.7}
 .pg>h1{margin-bottom:10px}.pg .ac+.mut,.pg #st+.mut{margin-top:18px}
+.pg .ac+h2,.pg #st+h2{margin-top:34px}
