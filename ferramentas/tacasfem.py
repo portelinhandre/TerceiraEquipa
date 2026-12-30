@@ -24,7 +24,7 @@ def tacas(out,hoje):
         tb=ordenar({r['t']:r for r in conta(U,J)},[(x['casa'],x['fora'],x['golos']) for x in J])   # confronto direto primeiro (artigo 14.º)
         for i,r in enumerate(tb,1):
             q[r['t']]=eq(r['t'],f"{i}.º no Grupo {g}")
-        S.append(dict(nome='Grupo '+g,texto='Cinco equipas, a uma volta; em cada jornada folga uma. Passam às meias-finais as duas primeiras. Os dias e as horas são provisórios. As datas das meias-finais e da final estão por confirmar.',tabela=tb,jogos=J))
+        S.append(dict(nome='Grupo '+g,texto='Cinco equipas, a uma volta; em cada jornada folga uma. Passam às meias-finais as duas primeiras. Os dias e as horas são provisórios. A final está prevista para o fim de semana de 3 e 4 de abril. As datas das meias-finais estão por confirmar.',tabela=tb,jogos=J))
     for s in S:
         for i,r in enumerate(s['tabela'],1): percurso('taca-liga-fem',f"Taça da Liga: {i}.º no {s['nome']}, com {r['pts']} {'ponto' if r['pts']==1 else 'pontos'} em {r['j']} {'jogo' if r['j']==1 else 'jogos'}",r['t'],s['jogos'],'Acabou a fase de grupos.')
     base=dict(de='fbpi',fem=True,nivel='Taças',escalao='Seniores femininos')
