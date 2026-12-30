@@ -599,8 +599,11 @@
   ],
   "marca": "CDT",
   "equip_nota": "Principal: fotografia do Jornal de Desporto de 19 de setembro de 2026. Alternativo: fotografia de jogo. Marca segundo o Football Kit Archive, da época passada. Guarda-redes: fotografia da equipa de juniores no Jornal de Desporto de 5 de dezembro de 2026.",
-  "nota": "Hélio Pinto substituiu Fábio Rego a 25 de novembro, depois do jogo no Barreiro.",
-  "pos_fonte": "zerozero"
+  "nota": "Hélio Pinto substituiu Fábio Rego a 25 de novembro, depois do jogo no Barreiro. O Conselho de Disciplina aplicou três jogos à porta fechada, a cumprir desde 30 de novembro. Desde então a equipa recebeu o Sesimbra e o Cova da Piedade; o terceiro jogo em casa é a 10 de janeiro, com o Charneca de Caparica.",
+  "pos_fonte": "zerozero",
+  "avisos_casa": {
+   "13": "Jogo à porta fechada, por confirmar: é o terceiro em casa desde o castigo de três jogos aplicado a 26 de novembro."
+  }
  },
  "GRA": {
   "nome": "CR O Grandolense",
@@ -1009,7 +1012,8 @@
   ],
   "marca": "DK Sportswear",
   "equip_nota": "Principal e alternativo: fotografias do Jornal de Desporto de agosto e setembro de 2026. Guarda-redes: recolha para a plataforma, dezembro de 2026.",
-  "pos_fonte": "zerozero e o Jornal de Desporto"
+  "pos_fonte": "zerozero e o Jornal de Desporto",
+  "nota": "A equipa soma 50 cartões amarelos em 12 jogos, o maior número da prova, segundo o Jornal de Desporto de 27 de dezembro."
  },
  "MOI": {
   "nome": "Moitense",
@@ -1427,7 +1431,11 @@
   ],
   "marca": "Adidas",
   "equip_nota": "Loja oficial da Desportiva, imagens de agosto e dezembro de 2025. Falta confirmar se são os de 2026/27.",
-  "pos_fonte": "zerozero"
+  "pos_fonte": "zerozero",
+  "nota": "O Conselho de Disciplina aplicou três jogos à porta fechada, a cumprir desde 30 de novembro. Desde então a equipa recebeu o Comércio e Indústria e o Sesimbra; o terceiro jogo em casa é a 10 de janeiro, com o Cova da Piedade. O clube apresentou recurso, sem decisão conhecida.",
+  "avisos_casa": {
+   "13": "Jogo à porta fechada, por confirmar: é o terceiro em casa desde o castigo de três jogos aplicado a 26 de novembro. O clube apresentou recurso, sem decisão conhecida."
+  }
  },
  "USA": {
   "nome": "União SC, Santiago do Cacém",
@@ -1545,7 +1553,7 @@
   ],
   "marca": "G7 Sport",
   "equip_nota": "Principal e branco: fotografias do Jornal de Desporto de agosto e setembro de 2026. Alternativo roxo e guarda-redes: recolha para a plataforma, dezembro de 2026. Calção do branco: recolha para a plataforma, dezembro de 2026.",
-  "nota": "José Carlos Reis é o treinador principal, segundo informação de dezembro de 2026. Carlos Ferreira saiu no fim de outubro e João Nunes esteve nas fichas da 9.ª à 12.ª jornada.",
+  "nota": "José Carlos Reis é o treinador principal, segundo informação de dezembro de 2026. Carlos Ferreira saiu no fim de outubro e João Nunes esteve nas fichas da 9.ª à 12.ª jornada. Ruan Pablo é o jogador com mais amarelos na prova: 8 em 12 jornadas, segundo o Jornal de Desporto de 27 de dezembro.",
   "pos_fonte": "Jornal de Desporto"
  },
  "AMO": {
@@ -1608,7 +1616,10 @@
   ],
   "marca": "Adidas",
   "equip_nota": "Fotografia publicada pela Amora FC SAD nas notícias da equipa B, em novembro de 2026.",
-  "nota": "Equipa B: sujeita às regras próprias das equipas B."
+  "nota": "Equipa B: sujeita às regras próprias das equipas B. O Conselho de Disciplina aplicou três jogos à porta fechada, a cumprir desde 30 de novembro. Desde então a equipa recebeu o Grandolense e os Pescadores; o terceiro jogo em casa é a 10 de janeiro, com o Comércio e Indústria.",
+  "avisos_casa": {
+   "13": "Jogo à porta fechada, por confirmar: é o terceiro em casa desde o castigo de três jogos aplicado a 26 de novembro."
+  }
  },
  "LAG": {
   "nome": "GD Lagameças",
