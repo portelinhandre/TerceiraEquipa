@@ -566,7 +566,8 @@
    {
     "eq": "AFO",
     "nome": "Adrian Lungu",
-    "min": "88"
+    "min": "88",
+    "tipo": "gp"
    }
   ],
   "vermelhos": [],
@@ -810,7 +811,8 @@
    {
     "eq": "PIN",
     "nome": "Jorge Iguarán",
-    "min": "55"
+    "min": "55",
+    "tipo": "gp"
    }
   ],
   "vermelhos": [],

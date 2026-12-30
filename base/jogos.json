@@ -38,12 +38,14 @@
 {
 "eq": "CMO",
 "nome": "Tiago Miguel",
-"min": "88"
+"min": "88",
+"tipo": "gp"
 },
 {
 "eq": "CMO",
 "nome": "João Moura",
-"min": "90"
+"min": "90",
+"tipo": "gp"
 }
 ],
 "vermelhos": [],
@@ -193,7 +195,8 @@
 {
 "eq": "USA",
 "nome": "Simão Silva",
-"min": "21"
+"min": "21",
+"tipo": "gp"
 },
 {
 "eq": "USA",
@@ -1029,7 +1032,8 @@
 {
 "eq": "CHA",
 "nome": "Bruno Pinheiro",
-"min": "8"
+"min": "8",
+"tipo": "gp"
 },
 {
 "eq": "GRA",
@@ -1049,7 +1053,8 @@
 {
 "eq": "CHA",
 "nome": "Bruno Pinheiro",
-"min": "59"
+"min": "59",
+"tipo": "gp"
 },
 {
 "eq": "CHA",
@@ -1233,7 +1238,8 @@
 {
 "eq": "CMO",
 "nome": "João Moura",
-"min": "90"
+"min": "90",
+"tipo": "gp"
 },
 {
 "eq": "CMO",
@@ -2413,7 +2419,8 @@
 {
 "eq": "ALF",
 "nome": "Micael Pereira",
-"min": "5"
+"min": "5",
+"tipo": "gp"
 },
 {
 "eq": "PAL",
