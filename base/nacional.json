@@ -799,7 +799,9 @@
   "PAR": "Já garantiu um lugar na fase de subida.",
   "SJV": "O treinador Sandro Raniere saiu em novembro. O sucessor está por confirmar.",
   "USE": "O treinador Pedro Emanuel saiu para a Naval em novembro. O sucessor está por confirmar.",
-  "SER": "O treinador Natan Costa saiu em dezembro e Martim Freitas orientou a equipa nos dois últimos jogos. Israel Dionísio foi anunciado a 28 de dezembro (O Jogo)."
+  "SER": "O treinador Natan Costa saiu em dezembro e Martim Freitas orientou a equipa nos dois últimos jogos. Israel Dionísio foi anunciado a 28 de dezembro (O Jogo).",
+  "ECA": "Uma fonte dá a Sanjoanense como visitada no jogo de 10 de janeiro com o Estrela da Calheta, com troca do jogo de 17 de abril. O campo está por confirmar.",
+  "SAJ": "Uma fonte dá a Sanjoanense como visitada no jogo de 10 de janeiro com o Estrela da Calheta, com troca do jogo de 17 de abril. O campo está por confirmar."
  },
  "series": [
   {
@@ -1574,7 +1576,7 @@
      "casa": "LEC",
      "fora": "TRO",
      "data": "2027-01-03",
-     "hora": "15:00"
+     "hora": "18:00"
     },
     {
      "j": 14,
@@ -1588,7 +1590,105 @@
      "casa": "FAF",
      "fora": "PAR",
      "data": "2027-01-04",
-     "hora": "20:30"
+     "hora": "19:00"
+    },
+    {
+     "j": 15,
+     "casa": "MCO",
+     "fora": "LEC",
+     "data": "2027-01-08",
+     "hora": "20:00"
+    },
+    {
+     "j": 15,
+     "casa": "VAR",
+     "fora": "SJV",
+     "data": "2027-01-09",
+     "hora": "15:00"
+    },
+    {
+     "j": 15,
+     "casa": "PAC",
+     "fora": "VSB",
+     "data": "2027-01-10",
+     "hora": "11:00"
+    },
+    {
+     "j": 15,
+     "casa": "PAR",
+     "fora": "VIA",
+     "data": "2027-01-10",
+     "hora": "18:00"
+    },
+    {
+     "j": 16,
+     "casa": "LEC",
+     "fora": "PAC",
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "j": 16,
+     "casa": "TRO",
+     "fora": "PAR",
+     "data": "2027-01-16",
+     "hora": "15:00"
+    },
+    {
+     "j": 16,
+     "casa": "VSB",
+     "fora": "VAR",
+     "data": "2027-01-16",
+     "hora": "15:00"
+    },
+    {
+     "j": 16,
+     "casa": "FAF",
+     "fora": "MCO",
+     "data": "2027-01-17",
+     "hora": "17:30"
+    },
+    {
+     "j": 17,
+     "casa": "VAR",
+     "fora": "LEC",
+     "data": "2027-01-24",
+     "hora": "20:00"
+    },
+    {
+     "j": 18,
+     "casa": "FAF",
+     "fora": "VAR",
+     "data": "2027-01-31",
+     "hora": "15:00"
+    },
+    {
+     "j": 18,
+     "casa": "LEC",
+     "fora": "VIA",
+     "data": "2027-01-31",
+     "hora": "15:00"
+    },
+    {
+     "j": 18,
+     "casa": "PAR",
+     "fora": "MCO",
+     "data": "2027-01-31",
+     "hora": "15:00"
+    },
+    {
+     "j": 18,
+     "casa": "TRO",
+     "fora": "PAC",
+     "data": "2027-01-31",
+     "hora": "15:00"
+    },
+    {
+     "j": 18,
+     "casa": "VSB",
+     "fora": "SJV",
+     "data": "2027-01-31",
+     "hora": "15:00"
     }
    ]
   },
@@ -2382,6 +2482,104 @@
      "fora": "OLI",
      "data": "2027-01-03",
      "hora": "20:30"
+    },
+    {
+     "j": 15,
+     "casa": "BEL",
+     "fora": "MAF",
+     "data": "2027-01-09",
+     "hora": "15:00"
+    },
+    {
+     "j": 15,
+     "casa": "LOU",
+     "fora": "SER",
+     "data": "2027-01-09",
+     "hora": "15:00"
+    },
+    {
+     "j": 15,
+     "casa": "LUS",
+     "fora": "USA",
+     "data": "2027-01-09",
+     "hora": "15:00"
+    },
+    {
+     "j": 15,
+     "casa": "CAL",
+     "fora": "ATL",
+     "data": "2027-01-10",
+     "hora": "14:00"
+    },
+    {
+     "j": 15,
+     "casa": "OLI",
+     "fora": "COV",
+     "data": "2027-01-10",
+     "hora": "16:00"
+    },
+    {
+     "j": 16,
+     "casa": "COV",
+     "fora": "BEL",
+     "data": "2027-01-16",
+     "hora": "11:00"
+    },
+    {
+     "j": 16,
+     "casa": "ATL",
+     "fora": "LOU",
+     "data": "2027-01-16",
+     "hora": "15:00"
+    },
+    {
+     "j": 16,
+     "casa": "MAF",
+     "fora": "CAL",
+     "data": "2027-01-16",
+     "hora": "17:00"
+    },
+    {
+     "j": 16,
+     "casa": "OLI",
+     "fora": "LUS",
+     "data": "2027-01-17",
+     "hora": "11:00"
+    },
+    {
+     "j": 17,
+     "casa": "LOU",
+     "fora": "MAF",
+     "data": "2027-01-22",
+     "hora": "20:00"
+    },
+    {
+     "j": 17,
+     "casa": "USA",
+     "fora": "ATL",
+     "data": "2027-01-23",
+     "hora": "15:00"
+    },
+    {
+     "j": 17,
+     "casa": "SER",
+     "fora": "LUS",
+     "data": "2027-01-23",
+     "hora": "15:00"
+    },
+    {
+     "j": 17,
+     "casa": "BEL",
+     "fora": "OLI",
+     "data": "2027-01-23",
+     "hora": "19:30"
+    },
+    {
+     "j": 17,
+     "casa": "CAL",
+     "fora": "COV",
+     "data": "2027-01-24",
+     "hora": "16:00"
     }
    ]
   },
@@ -4448,7 +4646,49 @@
      "casa": "MAC",
      "fora": "SAL",
      "data": "2027-01-30",
-     "hora": null
+     "hora": "15:00"
+    },
+    {
+     "j": 15,
+     "casa": "CAM",
+     "fora": "ALP",
+     "data": "2027-01-23",
+     "hora": "15:00"
+    },
+    {
+     "j": 15,
+     "casa": "LAM",
+     "fora": "OVA",
+     "data": "2027-01-23",
+     "hora": "16:00"
+    },
+    {
+     "j": 17,
+     "casa": "CAM",
+     "fora": "GUA",
+     "data": "2027-02-06",
+     "hora": "15:00"
+    },
+    {
+     "j": 17,
+     "casa": "OVA",
+     "fora": "ECA",
+     "data": "2027-02-06",
+     "hora": "15:00"
+    },
+    {
+     "j": 19,
+     "casa": "MAC",
+     "fora": "GUA",
+     "data": "2027-02-20",
+     "hora": "15:00"
+    },
+    {
+     "j": 23,
+     "casa": "MAC",
+     "fora": "CIN",
+     "data": "2027-03-20",
+     "hora": "15:00"
     }
    ]
   },
@@ -5479,6 +5719,13 @@
      "fora": "NOG",
      "data": "2027-01-10",
      "hora": "15:00"
+    },
+    {
+     "j": 15,
+     "casa": "MAL",
+     "fora": "FAT",
+     "data": "2027-01-23",
+     "hora": "16:00"
     }
    ]
   },
@@ -6505,7 +6752,7 @@
      "casa": "LAG",
      "fora": "IMO",
      "data": "2027-01-24",
-     "hora": null
+     "hora": "15:00"
     },
     {
      "j": 9,
@@ -6513,6 +6760,20 @@
      "fora": "SCB",
      "data": "2027-02-24",
      "hora": "19:00"
+    },
+    {
+     "j": 16,
+     "casa": "LAG",
+     "fora": "SCB",
+     "data": "2027-01-30",
+     "hora": "11:00"
+    },
+    {
+     "j": 23,
+     "casa": "SRP",
+     "fora": "SCB",
+     "data": "2027-03-21",
+     "hora": "14:00"
     }
    ]
   }

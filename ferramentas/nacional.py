@@ -5,7 +5,7 @@ JG=json.load(open(os.path.join(R,'base/jogadores.json'),encoding='utf-8'))   # p
 QP=json.load(open(os.path.join(R,'base/equipamentos_nac.json'),encoding='utf-8'))   # equipamentos por sigla
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];avisos=[];out=[];K=lambda t:'NAC-'+t
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
-F3=dict(nome='Liga 3',curto='Liga 3',apuram=4,linhas=[4],zona='Do 1.º ao 4.º: fase de subida à II Liga, que começa com zero pontos. Do 5.º ao 10.º: fase de permanência, que começa com pontos de bonificação.')
+F3=dict(nome='Liga 3',curto='Liga 3',apuram=4,linhas=[4],zona='Do 1.º ao 4.º: fase de subida à II Liga, que começa com zero pontos. Do 5.º ao 10.º: fase de permanência, que começa com pontos de bonificação. Os dias e as horas da 15.ª à 18.ª jornada estão por confirmar.')
 FC=dict(nome='Campeonato de Portugal',curto='CP',apuram=2,linhas=[2,10,12],zona='1.º e 2.º: fase de subida à Liga 3. Do 3.º ao 10.º: manutenção. 11.º e 12.º: play-off de manutenção. 13.º e 14.º: descida aos distritais.')
 for S in B['series']:
     I=F3 if S['liga'] else FC;L=[e['t'] for e in S['equipas']];n=len(L);V=n-1;DT=B['datas']['liga3' if S['liga'] else 'cp'];J={};er=lambda m:erros.append(f"{S['id']}: {m}")
