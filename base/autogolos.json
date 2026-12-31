@@ -1,6 +1,6 @@
 {
 "nota": "ag = golos que foram autogolos do adversário; jogos = [adversário, data, minuto]; mais = golos com autor que a lista do Flashscore não traz. Ver ferramentas/autogolos.py.",
-"atualizado": "2026-12-30",
+"atualizado": "2026-12-31",
 "nacional": {
  "PAC": {"ag": 1, "jogos": [["Trofense", "2026-11-08", "65"]]},
  "SJV": {"ag": 1, "jogos": [["Varzim", "2026-10-11", "82"]], "mais": [["Deivid Kauan", 1]]},
@@ -28,7 +28,9 @@
 },
 "feminino": {
  "SCP": {"ag": 1, "jogos": [["Marítimo", "2026-09-18", "90+3"]]},
- "VAL": {"ag": 1, "jogos": [["Marítimo", "2026-10-25", "45"]]}
+ "VAL": {"ag": 1, "jogos": [["Marítimo", "2026-10-25", "45"]]},
+ "FAM": {"ag": 1, "jogos": [["JuveForce", "2026-11-07", ""]]},
+ "OUR": {"ag": 1, "jogos": [["Fut. Benfica", "2026-12-19", ""]]}
 },
 "sub23": {
  "SCP": {"ag": 1, "jogos": [["Torreense", "2026-12-05", "19"]]},

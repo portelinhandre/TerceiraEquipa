@@ -2319,7 +2319,7 @@ null,
 "MED",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -2389,7 +2389,7 @@ null,
 "AVA",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -2487,7 +2487,7 @@ null,
 "AVA",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -2513,7 +2513,7 @@ null,
 ]
 ],
 "omitidos": 3,
-"golos_omitidos": 0,
+"golos_omitidos": 1,
 "parcial": true,
 "fonte": "pesquisa nas páginas do zerozero, 2026/27"
 },
@@ -2565,7 +2565,7 @@ null,
 "MED",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -2585,13 +2585,13 @@ null,
 "AVA",
 null,
 null,
-0,
+2,
 0,
 0
 ]
 ],
 "omitidos": 1,
-"golos_omitidos": 0,
+"golos_omitidos": 1,
 "parcial": true,
 "fonte": "pesquisa nas páginas do zerozero, 2026/27"
 },
@@ -2939,7 +2939,7 @@ null,
 "AVA",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -3265,7 +3265,7 @@ null,
 "AVA",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -3343,7 +3343,7 @@ null,
 "DEF",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -3363,7 +3363,7 @@ null,
 "DEF",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -3393,7 +3393,7 @@ null,
 "DEF",
 null,
 null,
-0,
+3,
 0,
 0
 ],
@@ -3413,7 +3413,7 @@ null,
 "MED",
 null,
 null,
-0,
+2,
 0,
 0
 ],
@@ -3423,7 +3423,7 @@ null,
 "MED",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -3433,7 +3433,7 @@ null,
 "MED",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -3443,7 +3443,7 @@ null,
 "MED",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -3463,7 +3463,7 @@ null,
 "AVA",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -3473,12 +3473,22 @@ null,
 "AVA",
 null,
 null,
-8,
+9,
+0,
+0
+],
+[
+"Liliana Gonçalves",
+19,
+"DEF",
+null,
+null,
+2,
 0,
 0
 ]
 ],
-"omitidos": 3,
+"omitidos": 2,
 "golos_omitidos": 0,
 "parcial": false,
 "fonte": "site do FC Famalicão, 2026/27"
@@ -6998,22 +7008,110 @@ null,
 [
 "Lorena Santana",
 3
+],
+[
+"Alex Day",
+1
+],
+[
+"Diana Barreto",
+1
 ]
 ],
-"SLBB": [],
-"OUR": [],
-"SCPB": [],
+"SLBB": [
+[
+"Janet Akekoromowei",
+1
+],
+[
+"Cristina Fernandes",
+1
+]
+],
+"OUR": [
+[
+"Clara Nóbrega",
+2
+],
+[
+"Natasha Wahnon",
+2
+],
+[
+"Gabi Ferreira",
+2
+],
+[
+"Carolina Pocinho",
+1
+],
+[
+"Inês Moreira",
+1
+],
+[
+"Bruna Cabá",
+1
+]
+],
+"SCPB": [
+[
+"Matilde Vaz",
+1
+]
+],
 "FUT": [
 [
 "Letycia Bonifácio",
 5
 ]
 ],
-"SET": [],
+"SET": [
+[
+"Carolina Santana",
+1
+]
+],
 "FAM": [
 [
 "Maria Gaspar",
-8
+9
+],
+[
+"Lexy Smith",
+3
+],
+[
+"Patrícia Teixeira",
+2
+],
+[
+"Liliana Gonçalves",
+2
+],
+[
+"Olivia Alvarez",
+1
+],
+[
+"Francisca Carvalho",
+1
+],
+[
+"Karol Lima",
+1
+],
+[
+"Kika Silva",
+1
+],
+[
+"Catarina Mairos",
+1
+],
+[
+"Charlene Nowotny",
+1
 ]
 ],
 "ALB": [
@@ -7022,7 +7120,16 @@ null,
 5
 ]
 ],
-"GIL": [],
+"GIL": [
+[
+"Verónica Khudyakova",
+1
+],
+[
+"Maria Malta",
+1
+]
+],
 "BRAB": [],
 "RTI": [],
 "JUV": [],
