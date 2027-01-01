@@ -3097,7 +3097,7 @@ null,
 "AVA",
 null,
 null,
-0,
+2,
 0,
 0
 ],
@@ -3117,7 +3117,7 @@ null,
 "AVA",
 null,
 null,
-0,
+2,
 0,
 0
 ],
@@ -3127,7 +3127,7 @@ null,
 "AVA",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -3137,7 +3137,17 @@ null,
 "AVA",
 null,
 null,
+1,
 0,
+0
+],
+[
+"Cristiana Martins",
+32,
+"AVA",
+null,
+null,
+1,
 0,
 0
 ]
@@ -3275,7 +3285,7 @@ null,
 "AVA",
 null,
 null,
-0,
+1,
 0,
 0
 ],
@@ -3617,7 +3627,7 @@ null,
 ]
 ],
 "omitidos": 0,
-"golos_omitidos": 0,
+"golos_omitidos": 1,
 "parcial": true,
 "fonte": "pesquisa nas páginas do zerozero, 2026/27"
 },
@@ -7118,6 +7128,30 @@ null,
 [
 "Joana Silva",
 5
+],
+[
+"Ivânia Moreira",
+2
+],
+[
+"Irlanda Lopes",
+2
+],
+[
+"Ana Barata",
+1
+],
+[
+"Joana Neves",
+1
+],
+[
+"Cristiana Martins",
+1
+],
+[
+"Malgorzata Lichwa",
+1
 ]
 ],
 "GIL": [
@@ -7128,9 +7162,22 @@ null,
 [
 "Maria Malta",
 1
+],
+[
+"Serena Queirós",
+1
+],
+[
+"Chelsea Wagner",
+1
 ]
 ],
-"BRAB": [],
+"BRAB": [
+[
+"Luana Bessa",
+3
+]
+],
 "RTI": [],
 "JUV": [],
 "ACA": [
