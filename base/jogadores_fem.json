@@ -2477,7 +2477,7 @@ null,
 "AVA",
 null,
 null,
-0,
+3,
 0,
 0
 ],
@@ -2497,7 +2497,7 @@ null,
 "AVA",
 null,
 null,
-0,
+3,
 0,
 0
 ],
@@ -2714,6 +2714,16 @@ null,
 null,
 null,
 0,
+0,
+0
+],
+[
+"Joana Reis",
+null,
+"AVA",
+null,
+null,
+3,
 0,
 0
 ]
@@ -7030,6 +7040,14 @@ null,
 ],
 "SLBB": [
 [
+"Diana Costa",
+3
+],
+[
+"Matilde Rucha",
+3
+],
+[
 "Janet Akekoromowei",
 1
 ],
@@ -7065,6 +7083,10 @@ null,
 ]
 ],
 "SCPB": [
+[
+"Joana Reis",
+3
+],
 [
 "Matilde Vaz",
 1
